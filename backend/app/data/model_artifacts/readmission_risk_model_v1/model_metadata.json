@@ -1,0 +1,74 @@
+{
+  "auc_roc": 0.6066176470588236,
+  "f1_score": 0.15384615384615385,
+  "cv_auc_mean": 0.5156271808999082,
+  "cv_auc_std": 0.067634642848753,
+  "feature_names": [
+    "length_of_stay",
+    "admission_type",
+    "insurance",
+    "race",
+    "age",
+    "gender",
+    "total_medications",
+    "unique_drugs",
+    "avg_doses_per_24h",
+    "high_risk_drug_count",
+    "polypharmacy"
+  ],
+  "training_date": "2026-02-23T21:25:02.864211",
+  "n_samples": 274,
+  "n_positive": 52,
+  "label_encoders": {
+    "admission_type": [
+      "AMBULATORY OBSERVATION",
+      "DIRECT EMER.",
+      "DIRECT OBSERVATION",
+      "ELECTIVE",
+      "EU OBSERVATION",
+      "EW EMER.",
+      "OBSERVATION ADMIT",
+      "SURGICAL SAME DAY ADMISSION",
+      "URGENT"
+    ],
+    "insurance": [
+      "Medicaid",
+      "Medicare",
+      "Other"
+    ],
+    "race": [
+      "BLACK/AFRICAN AMERICAN",
+      "BLACK/CAPE VERDEAN",
+      "HISPANIC OR LATINO",
+      "HISPANIC/LATINO - CUBAN",
+      "HISPANIC/LATINO - PUERTO RICAN",
+      "HISPANIC/LATINO - SALVADORAN",
+      "OTHER",
+      "PATIENT DECLINED TO ANSWER",
+      "PORTUGUESE",
+      "UNABLE TO OBTAIN",
+      "UNKNOWN",
+      "WHITE",
+      "WHITE - BRAZILIAN",
+      "WHITE - OTHER EUROPEAN"
+    ]
+  },
+  "categorical_columns": [
+    "admission_type",
+    "insurance",
+    "race"
+  ],
+  "feature_medians": {
+    "length_of_stay": 4.0,
+    "admission_type": 5.0,
+    "insurance": 2.0,
+    "race": 11.0,
+    "age": 60.0,
+    "gender": 0.0,
+    "total_medications": 47.5,
+    "unique_drugs": 28.0,
+    "avg_doses_per_24h": 1.4743571011104617,
+    "high_risk_drug_count": 22.5,
+    "polypharmacy": 1.0
+  }
+}

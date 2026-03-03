@@ -1,0 +1,12 @@
+{
+  "HEPARIN SODIUM+WARFARIN": {
+    "timestamp": "2026-02-22T12:51:00.554525",
+    "data": {
+      "drug_a": "HEPARIN",
+      "drug_b": "WARFARIN",
+      "risk": "Unknown",
+      "source": "OpenFDA",
+      "evidence": "Why dangerous: OpenFDA interaction data is incomplete for one or both drugs, so a harmful interaction cannot be safely excluded. Clinical effect: Uncertain clinical impact; monitor closely for unexpected adverse effects and treatment failure."
+    }
+  }
+}

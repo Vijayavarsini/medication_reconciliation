@@ -1,0 +1,3402 @@
+{
+  "heparin": {
+    "timestamp": "2026-03-02T18:32:18.743352+00:00",
+    "result": {
+      "standardized_name": "HEPARIN SODIUM",
+      "active_ingredient": "HEPARIN SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "warfarin": {
+    "timestamp": "2026-03-02T19:30:39.138102+00:00",
+    "result": {
+      "standardized_name": "WARFARIN",
+      "active_ingredient": "WARFARIN",
+      "matched_confidence": 0.95
+    }
+  },
+  "ibuprofen": {
+    "timestamp": "2026-03-02T19:33:06.128979+00:00",
+    "result": {
+      "standardized_name": "IBUPROFEN",
+      "active_ingredient": "IBUPROFEN",
+      "matched_confidence": 0.95
+    }
+  },
+  "insulin": {
+    "timestamp": "2026-03-02T19:20:06.240522+00:00",
+    "result": {
+      "standardized_name": "INSULIN LISPRO",
+      "active_ingredient": "INSULIN LISPRO",
+      "matched_confidence": 0.88
+    }
+  },
+  "insulin human regular": {
+    "timestamp": "2026-03-02T19:20:39.117787+00:00",
+    "result": {
+      "standardized_name": "INSULIN HUMAN REGULAR",
+      "active_ingredient": "INSULIN HUMAN REGULAR",
+      "matched_confidence": 0.35
+    }
+  },
+  "aspirin": {
+    "timestamp": "2026-03-02T18:32:05.010907+00:00",
+    "result": {
+      "standardized_name": "ASPIRIN",
+      "active_ingredient": "ASPIRIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "aspirin ec": {
+    "timestamp": "2026-03-02T20:12:10.674134+00:00",
+    "result": {
+      "standardized_name": "ASPIRIN EC",
+      "active_ingredient": "ASPIRIN EC",
+      "matched_confidence": 0.35
+    }
+  },
+  "bag": {
+    "timestamp": "2026-02-22T21:18:32.867554+00:00",
+    "result": {
+      "standardized_name": "BAG",
+      "active_ingredient": "BAG",
+      "matched_confidence": 0.35
+    }
+  },
+  "lisinopril": {
+    "timestamp": "2026-03-02T18:32:05.033854+00:00",
+    "result": {
+      "standardized_name": "LISINOPRIL",
+      "active_ingredient": "LISINOPRIL",
+      "matched_confidence": 0.95
+    }
+  },
+  "cefepime": {
+    "timestamp": "2026-03-02T19:20:30.121780+00:00",
+    "result": {
+      "standardized_name": "CEFEPIME",
+      "active_ingredient": "CEFEPIME HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "diltiazem": {
+    "timestamp": "2026-03-02T19:30:43.434745+00:00",
+    "result": {
+      "standardized_name": "DILTIAZEM HYDROCHLORIDE",
+      "active_ingredient": "DILTIAZEM HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "glucagon": {
+    "timestamp": "2026-03-02T19:19:44.199820+00:00",
+    "result": {
+      "standardized_name": "GLUCAGON",
+      "active_ingredient": "GLUCAGON",
+      "matched_confidence": 0.88
+    }
+  },
+  "hydrocortisone na succ": {
+    "timestamp": "2026-03-02T19:30:46.187100+00:00",
+    "result": {
+      "standardized_name": "HYDROCORTISONE NA SUCC",
+      "active_ingredient": "HYDROCORTISONE NA SUCC",
+      "matched_confidence": 0.35
+    }
+  },
+  "magnesium sulfate": {
+    "timestamp": "2026-03-02T18:32:36.279287+00:00",
+    "result": {
+      "standardized_name": "MAGNESIUM SULFATE IN DEXTROSE",
+      "active_ingredient": "MAGNESIUM SULFATE HEPTAHYDRATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "meropenem": {
+    "timestamp": "2026-03-02T19:30:49.452544+00:00",
+    "result": {
+      "standardized_name": "MEROPENEM",
+      "active_ingredient": "MEROPENEM",
+      "matched_confidence": 0.88
+    }
+  },
+  "metoprolol tartrate": {
+    "timestamp": "2026-03-02T19:29:14.265653+00:00",
+    "result": {
+      "standardized_name": "METOPROLOL TARTRATE",
+      "active_ingredient": "METOPROLOL TARTRATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "midazolam": {
+    "timestamp": "2026-03-02T19:30:52.707635+00:00",
+    "result": {
+      "standardized_name": "MIDAZOLAM HYDROCHLORIDE",
+      "active_ingredient": "MIDAZOLAM HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "famotidine": {
+    "timestamp": "2026-03-02T18:42:15.011497+00:00",
+    "result": {
+      "standardized_name": "FAMOTIDINE",
+      "active_ingredient": "FAMOTIDINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "metoprolol succinate xl": {
+    "timestamp": "2026-03-02T18:32:59.012823+00:00",
+    "result": {
+      "standardized_name": "METOPROLOL SUCCINATE XL",
+      "active_ingredient": "METOPROLOL SUCCINATE XL",
+      "matched_confidence": 0.35
+    }
+  },
+  "vancomycin": {
+    "timestamp": "2026-03-02T19:19:31.277545+00:00",
+    "result": {
+      "standardized_name": "VANCOMYCIN HYDROCHLORIDE",
+      "active_ingredient": "VANCOMYCIN HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "amiodarone": {
+    "timestamp": "2026-03-02T19:30:55.903631+00:00",
+    "result": {
+      "standardized_name": "AMIODARONE HYDROCHLORIDE",
+      "active_ingredient": "AMIODARONE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "bisacodyl": {
+    "timestamp": "2026-03-02T18:41:55.928510+00:00",
+    "result": {
+      "standardized_name": "BISACODYL SUPPOSITORY",
+      "active_ingredient": "BISACODYL",
+      "matched_confidence": 0.88
+    }
+  },
+  "chlorhexidine gluconate 0 12 oral rinse": {
+    "timestamp": "2026-03-02T19:30:59.049846+00:00",
+    "result": {
+      "standardized_name": "CHLORHEXIDINE GLUCONATE 0 12 ORAL RINSE",
+      "active_ingredient": "CHLORHEXIDINE GLUCONATE 0 12 ORAL RINSE",
+      "matched_confidence": 0.35
+    }
+  },
+  "iso osmotic sodium chloride": {
+    "timestamp": "2026-03-02T18:42:00.053476+00:00",
+    "result": {
+      "standardized_name": "ISO OSMOTIC SODIUM CHLORIDE",
+      "active_ingredient": "ISO OSMOTIC SODIUM CHLORIDE",
+      "matched_confidence": 0.35
+    }
+  },
+  "metronidazole": {
+    "timestamp": "2026-03-02T19:20:42.232440+00:00",
+    "result": {
+      "standardized_name": "METRONIDAZOLE",
+      "active_ingredient": "METRONIDAZOLE",
+      "matched_confidence": 0.88
+    }
+  },
+  "neomycin polymyxin bacitracin": {
+    "timestamp": "2026-03-02T19:19:55.904036+00:00",
+    "result": {
+      "standardized_name": "NEOMYCIN POLYMYXIN BACITRACIN",
+      "active_ingredient": "NEOMYCIN POLYMYXIN BACITRACIN",
+      "matched_confidence": 0.35
+    }
+  },
+  "0 9 sodium chloride": {
+    "timestamp": "2026-03-02T18:33:12.212519+00:00",
+    "result": {
+      "standardized_name": "0 9 SODIUM CHLORIDE",
+      "active_ingredient": "0 9 SODIUM CHLORIDE",
+      "matched_confidence": 0.35
+    }
+  },
+  "senna": {
+    "timestamp": "2026-03-02T18:33:16.140002+00:00",
+    "result": {
+      "standardized_name": "SENNA AND DOCUSATE SODIUM TABLETS, 8.6 MG AND 50 MG",
+      "active_ingredient": "DOCUSATE SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "verapamil": {
+    "timestamp": "2026-03-02T19:31:02.714252+00:00",
+    "result": {
+      "standardized_name": "VERAPAMIL HYDROCHLORIDE",
+      "active_ingredient": "VERAPAMIL HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "soln": {
+    "timestamp": "2026-03-02T19:31:05.661164+00:00",
+    "result": {
+      "standardized_name": "OFLOXACIN OPHTH SOLN",
+      "active_ingredient": "OFLOXACIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "ceftriaxone": {
+    "timestamp": "2026-03-02T19:31:09.049704+00:00",
+    "result": {
+      "standardized_name": "CEFTRIAXONE SODIUM",
+      "active_ingredient": "CEFTRIAXONE SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "doxycycline hyclate": {
+    "timestamp": "2026-03-02T19:31:12.294918+00:00",
+    "result": {
+      "standardized_name": "DOXYCYCLINE HYCLATE",
+      "active_ingredient": "DOXYCYCLINE HYCLATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "lidocaine 1": {
+    "timestamp": "2026-03-02T18:47:08.119592+00:00",
+    "result": {
+      "standardized_name": "4% LIDOCAINE, 1%MENTHOL",
+      "active_ingredient": "LIDOCAINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "piperacillin tazobactam": {
+    "timestamp": "2026-03-02T19:31:16.136642+00:00",
+    "result": {
+      "standardized_name": "PIPERACILLIN TAZOBACTAM",
+      "active_ingredient": "PIPERACILLIN TAZOBACTAM",
+      "matched_confidence": 0.35
+    }
+  },
+  "acetaminophen iv": {
+    "timestamp": "2026-03-02T18:33:36.598837+00:00",
+    "result": {
+      "standardized_name": "ACETAMINOPHEN IV",
+      "active_ingredient": "ACETAMINOPHEN IV",
+      "matched_confidence": 0.35
+    }
+  },
+  "ciprofloxacin iv": {
+    "timestamp": "2026-03-02T19:31:19.536994+00:00",
+    "result": {
+      "standardized_name": "CIPROFLOXACIN IV",
+      "active_ingredient": "CIPROFLOXACIN IV",
+      "matched_confidence": 0.35
+    }
+  },
+  "fentanyl citrate": {
+    "timestamp": "2026-03-02T19:31:22.727554+00:00",
+    "result": {
+      "standardized_name": "FENTANYL CITRATE",
+      "active_ingredient": "FENTANYL CITRATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "influenza vaccine quadrivalent": {
+    "timestamp": "2026-03-02T18:47:04.488524+00:00",
+    "result": {
+      "standardized_name": "INFLUENZA VACCINE QUADRIVALENT",
+      "active_ingredient": "INFLUENZA VACCINE QUADRIVALENT",
+      "matched_confidence": 0.35
+    }
+  },
+  "sodium chloride 0 9 flush": {
+    "timestamp": "2026-03-02T18:34:20.706675+00:00",
+    "result": {
+      "standardized_name": "SODIUM CHLORIDE 0 9 FLUSH",
+      "active_ingredient": "SODIUM CHLORIDE 0 9 FLUSH",
+      "matched_confidence": 0.35
+    }
+  },
+  "citrate dextrose 3 crrt": {
+    "timestamp": "2026-03-02T19:31:25.716348+00:00",
+    "result": {
+      "standardized_name": "CITRATE DEXTROSE 3 CRRT",
+      "active_ingredient": "CITRATE DEXTROSE 3 CRRT",
+      "matched_confidence": 0.35
+    }
+  },
+  "glucose gel": {
+    "timestamp": "2026-03-02T19:20:09.306285+00:00",
+    "result": {
+      "standardized_name": "GLUCOSE GEL",
+      "active_ingredient": "GLUCOSE GEL",
+      "matched_confidence": 0.35
+    }
+  },
+  "calcium gluconate": {
+    "timestamp": "2026-03-02T18:33:54.261669+00:00",
+    "result": {
+      "standardized_name": "CALCIUM GLUCONATE",
+      "active_ingredient": "CALCIUM GLUCONATE MONOHYDRATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "prismasate": {
+    "timestamp": "2026-03-02T19:31:28.693097+00:00",
+    "result": {
+      "standardized_name": "PRISMASATE",
+      "active_ingredient": "PRISMASATE",
+      "matched_confidence": 0.35
+    }
+  },
+  "epinephrine": {
+    "timestamp": "2026-03-02T19:31:32.015504+00:00",
+    "result": {
+      "standardized_name": "EPINEPHRINE",
+      "active_ingredient": "EPINEPHRINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "norepinephrine": {
+    "timestamp": "2026-03-02T18:33:45.420631+00:00",
+    "result": {
+      "standardized_name": "NOREPINEPHRINE BITARTRATE",
+      "active_ingredient": "NOREPINEPHRINE BITARTRATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "vasopressin": {
+    "timestamp": "2026-03-02T19:31:35.231114+00:00",
+    "result": {
+      "standardized_name": "VASOPRESSIN",
+      "active_ingredient": "VASOPRESSIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "potassium chloride": {
+    "timestamp": "2026-03-02T18:32:31.638858+00:00",
+    "result": {
+      "standardized_name": "POTASSIUM CHLORIDE",
+      "active_ingredient": "POTASSIUM CHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "sodium phosphate": {
+    "timestamp": "2026-03-02T19:31:38.326447+00:00",
+    "result": {
+      "standardized_name": "BETAMETHASONE SODIUM PHOSPHATE AND BETAMETHASONE ACETATE",
+      "active_ingredient": "BETAMETHASONE ACETATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "phenylephrine": {
+    "timestamp": "2026-03-02T18:33:49.938639+00:00",
+    "result": {
+      "standardized_name": "ACETAMINOPHEN, DEXTROMETHORPHAN HBR, PHENYLEPHRINE HCL",
+      "active_ingredient": "ACETAMINOPHEN",
+      "matched_confidence": 0.88
+    }
+  },
+  "vancomycin oral liquid": {
+    "timestamp": "2026-03-02T19:31:41.604599+00:00",
+    "result": {
+      "standardized_name": "VANCOMYCIN ORAL LIQUID",
+      "active_ingredient": "VANCOMYCIN ORAL LIQUID",
+      "matched_confidence": 0.35
+    }
+  },
+  "tobramycin sulfate": {
+    "timestamp": "2026-03-02T19:31:44.860800+00:00",
+    "result": {
+      "standardized_name": "TOBRAMYCIN SULFATE",
+      "active_ingredient": "TOBRAMYCIN SULFATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "iso osmotic dextrose": {
+    "timestamp": "2026-03-02T18:34:29.485505+00:00",
+    "result": {
+      "standardized_name": "ISO OSMOTIC DEXTROSE",
+      "active_ingredient": "ISO OSMOTIC DEXTROSE",
+      "matched_confidence": 0.35
+    }
+  },
+  "sterile water": {
+    "timestamp": "2026-02-22T21:18:50.807626+00:00",
+    "result": {
+      "standardized_name": "STERILE WATER",
+      "active_ingredient": "WATER",
+      "matched_confidence": 0.88
+    }
+  },
+  "heparin flush": {
+    "timestamp": "2026-03-02T18:34:34.617186+00:00",
+    "result": {
+      "standardized_name": "HEPARIN FLUSH",
+      "active_ingredient": "HEPARIN FLUSH",
+      "matched_confidence": 0.35
+    }
+  },
+  "dextrose 50": {
+    "timestamp": "2026-03-02T19:19:50.160217+00:00",
+    "result": {
+      "standardized_name": "DEXTROSE 50",
+      "active_ingredient": "DEXTROSE 50",
+      "matched_confidence": 0.35
+    }
+  },
+  "rocuronium": {
+    "timestamp": "2026-03-02T19:31:48.757508+00:00",
+    "result": {
+      "standardized_name": "ROCURONIUM BROMIDE",
+      "active_ingredient": "ROCURONIUM BROMIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "5 dextrose": {
+    "timestamp": "2026-03-02T18:34:25.108949+00:00",
+    "result": {
+      "standardized_name": "MILRINONE LACTATE IN 5% DEXTROSE",
+      "active_ingredient": "MILRINONE LACTATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "sw": {
+    "timestamp": "2026-03-02T18:42:22.597902+00:00",
+    "result": {
+      "standardized_name": "SW",
+      "active_ingredient": "SW",
+      "matched_confidence": 0.35
+    }
+  },
+  "ns": {
+    "timestamp": "2026-03-02T19:31:51.850728+00:00",
+    "result": {
+      "standardized_name": "NS",
+      "active_ingredient": "NS",
+      "matched_confidence": 0.35
+    }
+  },
+  "sodium bicarbonate": {
+    "timestamp": "2026-03-02T19:20:48.982329+00:00",
+    "result": {
+      "standardized_name": "SODIUM BICARBONATE",
+      "active_ingredient": "SODIUM BICARBONATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "lactated ringers": {
+    "timestamp": "2026-03-02T19:05:05.465119+00:00",
+    "result": {
+      "standardized_name": "LACTATED RINGERS",
+      "active_ingredient": "LACTATED RINGERS",
+      "matched_confidence": 0.35
+    }
+  },
+  "desmopressin acetate": {
+    "timestamp": "2026-03-02T19:31:55.594513+00:00",
+    "result": {
+      "standardized_name": "DESMOPRESSIN ACETATE",
+      "active_ingredient": "DESMOPRESSIN ACETATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "artificial tears": {
+    "timestamp": "2026-03-02T19:31:58.582058+00:00",
+    "result": {
+      "standardized_name": "ARTIFICIAL TEARS",
+      "active_ingredient": "DEXTRAN 70",
+      "matched_confidence": 0.88
+    }
+  },
+  "4 lidocaine 1 menthol": {
+    "timestamp": "2026-02-21T19:25:10.357666+00:00",
+    "result": {
+      "standardized_name": "4% LIDOCAINE, 1%MENTHOL",
+      "active_ingredient": "LIDOCAINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "acetaminophen dextromethorphan hbr phenylephrine hcl": {
+    "timestamp": "2026-03-03T05:07:45.712856+00:00",
+    "result": {
+      "standardized_name": "ACETAMINOPHEN, DEXTROMETHORPHAN HBR, PHENYLEPHRINE HCL",
+      "active_ingredient": "ACETAMINOPHEN",
+      "matched_confidence": 0.88
+    }
+  },
+  "amiodarone hydrochloride": {
+    "timestamp": "2026-03-03T05:07:50.443289+00:00",
+    "result": {
+      "standardized_name": "AMIODARONE HYDROCHLORIDE",
+      "active_ingredient": "AMIODARONE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "betamethasone sodium phosphate and betamethasone acetate": {
+    "timestamp": "2026-02-20T19:01:59.023805+00:00",
+    "result": {
+      "standardized_name": "BETAMETHASONE SODIUM PHOSPHATE AND BETAMETHASONE ACETATE",
+      "active_ingredient": "BETAMETHASONE ACETATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "bisacodyl suppository": {
+    "timestamp": "2026-03-03T05:07:56.835653+00:00",
+    "result": {
+      "standardized_name": "BISACODYL SUPPOSITORY",
+      "active_ingredient": "BISACODYL",
+      "matched_confidence": 0.88
+    }
+  },
+  "ceftriaxone sodium": {
+    "timestamp": "2026-02-21T19:25:15.412881+00:00",
+    "result": {
+      "standardized_name": "CEFTRIAXONE SODIUM",
+      "active_ingredient": "CEFTRIAXONE SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "diltiazem hydrochloride": {
+    "timestamp": "2026-03-03T05:02:29.648691+00:00",
+    "result": {
+      "standardized_name": "DILTIAZEM HYDROCHLORIDE",
+      "active_ingredient": "DILTIAZEM HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "heparin sodium": {
+    "timestamp": "2026-03-02T18:47:01.618957+00:00",
+    "result": {
+      "standardized_name": "HEPARIN SODIUM",
+      "active_ingredient": "HEPARIN SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "insulin lispro": {
+    "timestamp": "2026-03-03T05:02:43.788898+00:00",
+    "result": {
+      "standardized_name": "INSULIN LISPRO",
+      "active_ingredient": "INSULIN LISPRO",
+      "matched_confidence": 0.88
+    }
+  },
+  "magnesium sulfate in dextrose": {
+    "timestamp": "2026-03-03T05:02:48.391420+00:00",
+    "result": {
+      "standardized_name": "MAGNESIUM SULFATE IN DEXTROSE",
+      "active_ingredient": "MAGNESIUM SULFATE HEPTAHYDRATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "midazolam hydrochloride": {
+    "timestamp": "2026-03-03T05:08:28.713325+00:00",
+    "result": {
+      "standardized_name": "MIDAZOLAM HYDROCHLORIDE",
+      "active_ingredient": "MIDAZOLAM HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "milrinone lactate in 5 dextrose": {
+    "timestamp": "2026-03-03T05:08:33.589227+00:00",
+    "result": {
+      "standardized_name": "MILRINONE LACTATE IN 5% DEXTROSE",
+      "active_ingredient": "MILRINONE LACTATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "norepinephrine bitartrate": {
+    "timestamp": "2026-03-03T05:02:56.991110+00:00",
+    "result": {
+      "standardized_name": "NOREPINEPHRINE BITARTRATE",
+      "active_ingredient": "NOREPINEPHRINE BITARTRATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "ofloxacin ophth soln": {
+    "timestamp": "2026-02-22T09:32:48.065569+00:00",
+    "result": {
+      "standardized_name": "OFLOXACIN OPHTH SOLN",
+      "active_ingredient": "OFLOXACIN OPHTH SOLN",
+      "matched_confidence": 0.35
+    }
+  },
+  "rocuronium bromide": {
+    "timestamp": "2026-02-20T19:03:09.343982+00:00",
+    "result": {
+      "standardized_name": "ROCURONIUM BROMIDE",
+      "active_ingredient": "ROCURONIUM BROMIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "senna and docusate sodium 8 and": {
+    "timestamp": "2026-03-03T05:03:20.597718+00:00",
+    "result": {
+      "standardized_name": "SENNA AND DOCUSATE SODIUM 8 AND",
+      "active_ingredient": "SENNA AND DOCUSATE SODIUM 8 AND",
+      "matched_confidence": 0.35
+    }
+  },
+  "vancomycin hydrochloride": {
+    "timestamp": "2026-03-03T05:03:29.757369+00:00",
+    "result": {
+      "standardized_name": "VANCOMYCIN HYDROCHLORIDE",
+      "active_ingredient": "VANCOMYCIN HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "verapamil hydrochloride": {
+    "timestamp": "2026-02-20T19:03:27.899769+00:00",
+    "result": {
+      "standardized_name": "VERAPAMIL HYDROCHLORIDE",
+      "active_ingredient": "VERAPAMIL HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "lorazepam": {
+    "timestamp": "2026-03-02T19:19:34.862164+00:00",
+    "result": {
+      "standardized_name": "LORAZEPAM",
+      "active_ingredient": "LORAZEPAM",
+      "matched_confidence": 0.88
+    }
+  },
+  "atorvastatin": {
+    "timestamp": "2026-03-02T18:32:09.892154+00:00",
+    "result": {
+      "standardized_name": "ATORVASTATIN",
+      "active_ingredient": "ATORVASTATIN",
+      "matched_confidence": 0.95
+    }
+  },
+  "glipizide": {
+    "timestamp": "2026-02-20T19:22:05.618540+00:00",
+    "result": {
+      "standardized_name": "GLIPIZIDE",
+      "active_ingredient": "GLIPIZIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "isosorbide dinitrate": {
+    "timestamp": "2026-03-02T18:32:27.545948+00:00",
+    "result": {
+      "standardized_name": "ISOSORBIDE DINITRATE",
+      "active_ingredient": "ISOSORBIDE DINITRATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "milk of magnesia": {
+    "timestamp": "2026-03-03T03:55:44.144829+00:00",
+    "result": {
+      "standardized_name": "PHILLIPS ORIGINAL MILK OF MAGNESIA",
+      "active_ingredient": "MAGNESIUM HYDROXIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "nitroglycerin sl": {
+    "timestamp": "2026-03-03T05:02:11.726221+00:00",
+    "result": {
+      "standardized_name": "NITROGLYCERIN SL",
+      "active_ingredient": "NITROGLYCERIN SL",
+      "matched_confidence": 0.35
+    }
+  },
+  "tamsulosin": {
+    "timestamp": "2026-02-24T08:31:13.250250+00:00",
+    "result": {
+      "standardized_name": "TAMSULOSIN HYDROCHLORIDE",
+      "active_ingredient": "TAMSULOSIN HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "docusate sodium": {
+    "timestamp": "2026-03-02T18:33:07.996281+00:00",
+    "result": {
+      "standardized_name": "SENNA AND DOCUSATE SODIUM TABLETS, 8.6 MG AND 50 MG",
+      "active_ingredient": "DOCUSATE SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "furosemide": {
+    "timestamp": "2026-03-02T18:32:14.294536+00:00",
+    "result": {
+      "standardized_name": "FUROSEMIDE",
+      "active_ingredient": "FUROSEMIDE",
+      "matched_confidence": 0.95
+    }
+  },
+  "ketorolac": {
+    "timestamp": "2026-03-02T19:33:09.287105+00:00",
+    "result": {
+      "standardized_name": "KETOROLAC TROMETHAMINE",
+      "active_ingredient": "KETOROLAC TROMETHAMINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "metformin": {
+    "timestamp": "2026-03-03T04:44:51.284698+00:00",
+    "result": {
+      "standardized_name": "METFORMIN",
+      "active_ingredient": "METFORMIN",
+      "matched_confidence": 0.95
+    }
+  },
+  "metoclopramide": {
+    "timestamp": "2026-03-03T03:55:58.682512+00:00",
+    "result": {
+      "standardized_name": "METOCLOPRAMIDE",
+      "active_ingredient": "METOCLOPRAMIDE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "ondansetron": {
+    "timestamp": "2026-03-02T18:42:11.067164+00:00",
+    "result": {
+      "standardized_name": "ONDANSETRON HYDROCHLORIDE",
+      "active_ingredient": "ONDANSETRON HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "protamine sulfate": {
+    "timestamp": "2026-02-22T14:59:11.283787+00:00",
+    "result": {
+      "standardized_name": "PROTAMINE SULFATE",
+      "active_ingredient": "PROTAMINE SULFATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "ranitidine": {
+    "timestamp": "2026-03-03T03:56:03.036644+00:00",
+    "result": {
+      "standardized_name": "RANITIDINE",
+      "active_ingredient": "RANITIDINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "syringe": {
+    "timestamp": "2026-02-22T21:18:46.653860+00:00",
+    "result": {
+      "standardized_name": "SYRINGE",
+      "active_ingredient": "SYRINGE",
+      "matched_confidence": 0.35
+    }
+  },
+  "acetaminophen": {
+    "timestamp": "2026-03-02T18:35:07.318473+00:00",
+    "result": {
+      "standardized_name": "ACETAMINOPHEN",
+      "active_ingredient": "ACETAMINOPHEN",
+      "matched_confidence": 0.95
+    }
+  },
+  "mupirocin nasal ointment 2": {
+    "timestamp": "2026-03-03T03:56:17.234898+00:00",
+    "result": {
+      "standardized_name": "MUPIROCIN NASAL OINTMENT 2",
+      "active_ingredient": "MUPIROCIN NASAL OINTMENT 2",
+      "matched_confidence": 0.35
+    }
+  },
+  "dexmedetomidine": {
+    "timestamp": "2026-03-02T20:10:00.061226+00:00",
+    "result": {
+      "standardized_name": "DEXMEDETOMIDINE",
+      "active_ingredient": "DEXMEDETOMIDINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "influenza virus vaccine": {
+    "timestamp": "2026-03-02T18:33:41.292928+00:00",
+    "result": {
+      "standardized_name": "INFLUENZA VIRUS VACCINE",
+      "active_ingredient": "INFLUENZA VIRUS VACCINE",
+      "matched_confidence": 0.35
+    }
+  },
+  "nitroglycerin": {
+    "timestamp": "2026-03-02T20:10:06.899646+00:00",
+    "result": {
+      "standardized_name": "NITROGLYCERIN",
+      "active_ingredient": "NITROGLYCERIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "propofol": {
+    "timestamp": "2026-03-02T20:10:10.353277+00:00",
+    "result": {
+      "standardized_name": "PROPOFOL",
+      "active_ingredient": "PROPOFOL",
+      "matched_confidence": 0.88
+    }
+  },
+  "cefazolin": {
+    "timestamp": "2026-03-02T18:32:14.267367+00:00",
+    "result": {
+      "standardized_name": "CEFAZOLIN",
+      "active_ingredient": "CEFAZOLIN SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "cephalexin": {
+    "timestamp": "2026-03-02T18:34:58.990375+00:00",
+    "result": {
+      "standardized_name": "CEPHALEXIN",
+      "active_ingredient": "CEPHALEXIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "neostigmine": {
+    "timestamp": "2026-03-03T03:56:08.068438+00:00",
+    "result": {
+      "standardized_name": "NEOSTIGMINE METHYLSULFATE",
+      "active_ingredient": "NEOSTIGMINE METHYLSULFATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "oxycodone acetaminophen": {
+    "timestamp": "2026-03-02T18:34:43.464142+00:00",
+    "result": {
+      "standardized_name": "OXYCODONE ACETAMINOPHEN",
+      "active_ingredient": "OXYCODONE ACETAMINOPHEN",
+      "matched_confidence": 0.35
+    }
+  },
+  "hydromorphone": {
+    "timestamp": "2026-03-02T18:34:54.617452+00:00",
+    "result": {
+      "standardized_name": "HYDROMORPHONE HYDROCHLORIDE",
+      "active_ingredient": "HYDROMORPHONE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "glycopyrrolate": {
+    "timestamp": "2026-03-03T03:56:12.621807+00:00",
+    "result": {
+      "standardized_name": "GLYCOPYRROLATE",
+      "active_ingredient": "GLYCOPYRROLATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "meperidine": {
+    "timestamp": "2026-02-22T13:13:05.545692+00:00",
+    "result": {
+      "standardized_name": "MEPERIDINE HYDROCHLORIDE",
+      "active_ingredient": "MEPERIDINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "morphine sulfate": {
+    "timestamp": "2026-03-02T18:46:52.597653+00:00",
+    "result": {
+      "standardized_name": "MORPHINE SULFATE",
+      "active_ingredient": "MORPHINE SULFATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "hydromorphone hydrochloride": {
+    "timestamp": "2026-03-03T05:38:03.375696+00:00",
+    "result": {
+      "standardized_name": "HYDROMORPHONE HYDROCHLORIDE",
+      "active_ingredient": "HYDROMORPHONE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "ketorolac tromethamine": {
+    "timestamp": "2026-03-03T05:08:23.553964+00:00",
+    "result": {
+      "standardized_name": "KETOROLAC TROMETHAMINE",
+      "active_ingredient": "KETOROLAC TROMETHAMINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "meperidine hydrochloride": {
+    "timestamp": "2026-02-20T19:23:45.868192+00:00",
+    "result": {
+      "standardized_name": "MEPERIDINE HYDROCHLORIDE",
+      "active_ingredient": "MEPERIDINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "neostigmine methylsulfate": {
+    "timestamp": "2026-03-03T05:08:38.249011+00:00",
+    "result": {
+      "standardized_name": "NEOSTIGMINE METHYLSULFATE",
+      "active_ingredient": "NEOSTIGMINE METHYLSULFATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "ondansetron hydrochloride": {
+    "timestamp": "2026-03-03T05:03:01.603613+00:00",
+    "result": {
+      "standardized_name": "ONDANSETRON HYDROCHLORIDE",
+      "active_ingredient": "ONDANSETRON HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "phillips original milk of magnesia": {
+    "timestamp": "2026-03-03T05:08:42.700487+00:00",
+    "result": {
+      "standardized_name": "PHILLIPS ORIGINAL MILK OF MAGNESIA",
+      "active_ingredient": "MAGNESIUM HYDROXIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "tamsulosin hydrochloride": {
+    "timestamp": "2026-02-21T21:38:33.521810+00:00",
+    "result": {
+      "standardized_name": "TAMSULOSIN HYDROCHLORIDE",
+      "active_ingredient": "TAMSULOSIN HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "ipratropium bromide neb": {
+    "timestamp": "2026-03-02T19:32:39.688566+00:00",
+    "result": {
+      "standardized_name": "IPRATROPIUM BROMIDE NEB",
+      "active_ingredient": "IPRATROPIUM BROMIDE NEB",
+      "matched_confidence": 0.35
+    }
+  },
+  "nicotine patch": {
+    "timestamp": "2026-03-02T19:32:46.782000+00:00",
+    "result": {
+      "standardized_name": "NICOTINE PATCH",
+      "active_ingredient": "NICOTINE PATCH",
+      "matched_confidence": 0.35
+    }
+  },
+  "raltegravir": {
+    "timestamp": "2026-02-21T07:06:21.781294+00:00",
+    "result": {
+      "standardized_name": "RALTEGRAVIR",
+      "active_ingredient": "RALTEGRAVIR POTASSIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "emtricitabine tenofovir": {
+    "timestamp": "2026-02-21T07:06:25.826638+00:00",
+    "result": {
+      "standardized_name": "EMTRICITABINE TENOFOVIR",
+      "active_ingredient": "EMTRICITABINE TENOFOVIR",
+      "matched_confidence": 0.35
+    }
+  },
+  "spironolactone": {
+    "timestamp": "2026-03-02T18:34:39.219558+00:00",
+    "result": {
+      "standardized_name": "SPIRONOLACTONE",
+      "active_ingredient": "SPIRONOLACTONE",
+      "matched_confidence": 0.88
+    }
+  },
+  "albuterol inhaler": {
+    "timestamp": "2026-03-02T19:33:19.558283+00:00",
+    "result": {
+      "standardized_name": "ALBUTEROL INHALER",
+      "active_ingredient": "ALBUTEROL INHALER",
+      "matched_confidence": 0.35
+    }
+  },
+  "tylenol": {
+    "timestamp": "2026-03-03T04:44:51.261691+00:00",
+    "result": {
+      "standardized_name": "ACETAMINOPHEN",
+      "active_ingredient": "ACETAMINOPHEN",
+      "matched_confidence": 0.98
+    }
+  },
+  "unknown xyz drug": {
+    "timestamp": "2026-03-03T04:44:51.273473+00:00",
+    "result": {
+      "standardized_name": "UNKNOWN XYZ DRUG",
+      "active_ingredient": "UNKNOWN XYZ DRUG",
+      "matched_confidence": 0.35
+    }
+  },
+  "vitamin d": {
+    "timestamp": "2026-03-02T18:34:16.544281+00:00",
+    "result": {
+      "standardized_name": "ASCORBIC ACID, SODIUM FLUORIDE, VITAMIN A AND VITAMIN D",
+      "active_ingredient": "ASCORBIC ACID",
+      "matched_confidence": 0.88
+    }
+  },
+  "cetirizine": {
+    "timestamp": "2026-03-03T04:44:55.300996+00:00",
+    "result": {
+      "standardized_name": "CETIRIZINE HYDROCHLORIDE",
+      "active_ingredient": "CETIRIZINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "tiotropium bromide": {
+    "timestamp": "2026-03-02T19:32:30.338573+00:00",
+    "result": {
+      "standardized_name": "TIOTROPIUM BROMIDE AND OLODATEROL",
+      "active_ingredient": "OLODATEROL HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "diazepam": {
+    "timestamp": "2026-02-23T18:28:01.223906+00:00",
+    "result": {
+      "standardized_name": "DIAZEPAM",
+      "active_ingredient": "DIAZEPAM",
+      "matched_confidence": 0.88
+    }
+  },
+  "albuterol 0 083 neb soln": {
+    "timestamp": "2026-03-02T19:32:33.413274+00:00",
+    "result": {
+      "standardized_name": "ALBUTEROL 0 083 NEB SOLN",
+      "active_ingredient": "ALBUTEROL 0 083 NEB SOLN",
+      "matched_confidence": 0.35
+    }
+  },
+  "hydroxyzine": {
+    "timestamp": "2026-02-23T06:41:59.732427+00:00",
+    "result": {
+      "standardized_name": "HYDROXYZINE PAMOATE",
+      "active_ingredient": "HYDROXYZINE PAMOATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "miconazole powder 2": {
+    "timestamp": "2026-03-02T21:06:42.848290+00:00",
+    "result": {
+      "standardized_name": "MICONAZOLE POWDER 2",
+      "active_ingredient": "MICONAZOLE POWDER 2",
+      "matched_confidence": 0.35
+    }
+  },
+  "morphine sulfate ir": {
+    "timestamp": "2026-02-23T17:27:37.736664+00:00",
+    "result": {
+      "standardized_name": "MORPHINE SULFATE IR",
+      "active_ingredient": "MORPHINE SULFATE IR",
+      "matched_confidence": 0.35
+    }
+  },
+  "quetiapine fumarate": {
+    "timestamp": "2026-03-02T20:10:17.076901+00:00",
+    "result": {
+      "standardized_name": "QUETIAPINE FUMARATE",
+      "active_ingredient": "QUETIAPINE FUMARATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "calcium carbonate": {
+    "timestamp": "2026-03-02T19:19:47.139850+00:00",
+    "result": {
+      "standardized_name": "CALCIUM CARBONATE",
+      "active_ingredient": "CALCIUM CARBONATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "magnesium oxide": {
+    "timestamp": "2026-03-02T20:05:13.532127+00:00",
+    "result": {
+      "standardized_name": "MAGNESIUM OXIDE",
+      "active_ingredient": "MAGNESIUM OXIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "morphine sr": {
+    "timestamp": "2026-03-03T05:00:54.958553+00:00",
+    "result": {
+      "standardized_name": "MORPHINE SR",
+      "active_ingredient": "MORPHINE SR",
+      "matched_confidence": 0.35
+    }
+  },
+  "rosuvastatin calcium": {
+    "timestamp": "2026-02-22T16:17:43.494929+00:00",
+    "result": {
+      "standardized_name": "ROSUVASTATIN CALCIUM",
+      "active_ingredient": "ROSUVASTATIN CALCIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "fluconazole": {
+    "timestamp": "2026-03-03T06:02:50.297795+00:00",
+    "result": {
+      "standardized_name": "FLUCONAZOLE",
+      "active_ingredient": "FLUCONAZOLE",
+      "matched_confidence": 0.88
+    }
+  },
+  "clindamycin": {
+    "timestamp": "2026-03-02T19:20:45.894872+00:00",
+    "result": {
+      "standardized_name": "CLINDAMYCIN PHOSPHATE",
+      "active_ingredient": "CLINDAMYCIN PHOSPHATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "sodium chloride nasal": {
+    "timestamp": "2026-02-23T16:28:34.791756+00:00",
+    "result": {
+      "standardized_name": "SODIUM CHLORIDE NASAL",
+      "active_ingredient": "SODIUM CHLORIDE NASAL",
+      "matched_confidence": 0.35
+    }
+  },
+  "nystatin cream": {
+    "timestamp": "2026-03-02T20:10:20.121049+00:00",
+    "result": {
+      "standardized_name": "NYSTATIN CREAM",
+      "active_ingredient": "NYSTATIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "oxycodone": {
+    "timestamp": "2026-03-02T18:41:47.056668+00:00",
+    "result": {
+      "standardized_name": "OXYCODONE HYDROCHLORIDE",
+      "active_ingredient": "OXYCODONE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "pantoprazole": {
+    "timestamp": "2026-03-02T18:46:34.211808+00:00",
+    "result": {
+      "standardized_name": "PANTOPRAZOLE SODIUM",
+      "active_ingredient": "PANTOPRAZOLE SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "sertraline": {
+    "timestamp": "2026-02-21T10:01:34.351015+00:00",
+    "result": {
+      "standardized_name": "SERTRALINE HYDROCHLORIDE",
+      "active_ingredient": "SERTRALINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "losartan potassium": {
+    "timestamp": "2026-03-02T20:04:28.757457+00:00",
+    "result": {
+      "standardized_name": "LOSARTAN POTASSIUM",
+      "active_ingredient": "LOSARTAN POTASSIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "levofloxacin": {
+    "timestamp": "2026-03-02T19:33:12.925760+00:00",
+    "result": {
+      "standardized_name": "LEVOFLOXACIN",
+      "active_ingredient": "LEVOFLOXACIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "atropine sulfate": {
+    "timestamp": "2026-03-02T20:12:23.687966+00:00",
+    "result": {
+      "standardized_name": "ATROPINE SULFATE",
+      "active_ingredient": "ATROPINE SULFATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "acetaminophen caff butalbital": {
+    "timestamp": "2026-03-02T18:41:36.551794+00:00",
+    "result": {
+      "standardized_name": "ACETAMINOPHEN CAFF BUTALBITAL",
+      "active_ingredient": "ACETAMINOPHEN CAFF BUTALBITAL",
+      "matched_confidence": 0.35
+    }
+  },
+  "fluticasone propionate nasal": {
+    "timestamp": "2026-03-03T05:02:20.739423+00:00",
+    "result": {
+      "standardized_name": "FLUTICASONE PROPIONATE NASAL",
+      "active_ingredient": "FLUTICASONE PROPIONATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "clindamycin phosphate": {
+    "timestamp": "2026-02-21T10:02:06.207446+00:00",
+    "result": {
+      "standardized_name": "CLINDAMYCIN PHOSPHATE",
+      "active_ingredient": "CLINDAMYCIN PHOSPHATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "hydroxyzine pamoate": {
+    "timestamp": "2026-02-21T10:02:10.804836+00:00",
+    "result": {
+      "standardized_name": "HYDROXYZINE PAMOATE",
+      "active_ingredient": "HYDROXYZINE PAMOATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "tiotropium bromide and olodaterol": {
+    "timestamp": "2026-02-21T10:02:16.483340+00:00",
+    "result": {
+      "standardized_name": "TIOTROPIUM BROMIDE AND OLODATEROL",
+      "active_ingredient": "OLODATEROL HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "tuberculin protein": {
+    "timestamp": "2026-03-02T19:20:22.874809+00:00",
+    "result": {
+      "standardized_name": "TUBERCULIN PROTEIN",
+      "active_ingredient": "TUBERCULIN PROTEIN",
+      "matched_confidence": 0.35
+    }
+  },
+  "vial": {
+    "timestamp": "2026-03-02T18:46:30.456117+00:00",
+    "result": {
+      "standardized_name": "VIAL",
+      "active_ingredient": "VIAL",
+      "matched_confidence": 0.35
+    }
+  },
+  "folic acid": {
+    "timestamp": "2026-03-02T20:10:13.608777+00:00",
+    "result": {
+      "standardized_name": "FERROUS FUMARATE AND POLYSACCHRIDE IRON COMPLEX AND FOLIC ACID",
+      "active_ingredient": "ASCORBIC ACID",
+      "matched_confidence": 0.88
+    }
+  },
+  "midodrine": {
+    "timestamp": "2026-02-22T16:17:15.332019+00:00",
+    "result": {
+      "standardized_name": "MIDODRINE HYDROCHLORIDE",
+      "active_ingredient": "MIDODRINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "multivitamins w minerals": {
+    "timestamp": "2026-03-02T21:07:10.849466+00:00",
+    "result": {
+      "standardized_name": "MULTIVITAMINS W MINERALS",
+      "active_ingredient": "MULTIVITAMINS W MINERALS",
+      "matched_confidence": 0.35
+    }
+  },
+  "nephrocaps": {
+    "timestamp": "2026-03-02T19:19:37.806436+00:00",
+    "result": {
+      "standardized_name": "NEPHROCAPS",
+      "active_ingredient": "NEPHROCAPS",
+      "matched_confidence": 0.35
+    }
+  },
+  "sarna lotion": {
+    "timestamp": "2026-03-02T19:29:10.736807+00:00",
+    "result": {
+      "standardized_name": "SARNA LOTION",
+      "active_ingredient": "SARNA LOTION",
+      "matched_confidence": 0.35
+    }
+  },
+  "loratadine": {
+    "timestamp": "2026-02-21T10:29:34.756224+00:00",
+    "result": {
+      "standardized_name": "LORATADINE",
+      "active_ingredient": "LORATADINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "albumin 25": {
+    "timestamp": "2026-03-02T18:34:02.353893+00:00",
+    "result": {
+      "standardized_name": "ALBUMIN 25",
+      "active_ingredient": "ALBUMIN 25",
+      "matched_confidence": 0.35
+    }
+  },
+  "allopurinol": {
+    "timestamp": "2026-02-24T08:31:21.853697+00:00",
+    "result": {
+      "standardized_name": "ALLOPURINOL",
+      "active_ingredient": "ALLOPURINOL",
+      "matched_confidence": 0.88
+    }
+  },
+  "ascorbic acid": {
+    "timestamp": "2026-02-22T14:55:47.224396+00:00",
+    "result": {
+      "standardized_name": "ASCORBIC ACID",
+      "active_ingredient": "ASCORBIC ACID",
+      "matched_confidence": 0.35
+    }
+  },
+  "lactulose": {
+    "timestamp": "2026-03-02T18:46:57.886597+00:00",
+    "result": {
+      "standardized_name": "LACTULOSE",
+      "active_ingredient": "LACTULOSE",
+      "matched_confidence": 0.88
+    }
+  },
+  "rifaximin": {
+    "timestamp": "2026-02-21T10:30:02.999439+00:00",
+    "result": {
+      "standardized_name": "RIFAXIMIN",
+      "active_ingredient": "RIFAXIMIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "thiamine": {
+    "timestamp": "2026-03-02T19:04:44.540353+00:00",
+    "result": {
+      "standardized_name": "THIAMINE HYDROCHLORIDE INJECTION, SOLUTION",
+      "active_ingredient": "THIAMINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "vitamin e": {
+    "timestamp": "2026-02-21T10:30:12.758823+00:00",
+    "result": {
+      "standardized_name": "VITAMIN E AND KUKUI NUT OIL SOOTHING POST-SHAVE 48H ANTIPERSPIRANT DEODORANT",
+      "active_ingredient": "ALUMINUM SESQUICHLOROHYDRATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "octreotide acetate": {
+    "timestamp": "2026-02-23T15:25:54.235028+00:00",
+    "result": {
+      "standardized_name": "OCTREOTIDE ACETATE",
+      "active_ingredient": "OCTREOTIDE ACETATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "pyridoxine": {
+    "timestamp": "2026-02-21T10:30:21.978473+00:00",
+    "result": {
+      "standardized_name": "ASCORBIC ACID, CHOLECALCIFEROL, .ALPHA.-TOCOPHEROL ACETATE, DL-, PYRIDOXINE, FOLIC ACID, CYANOCOBALAMIN, CALCIUM, FERROUS FUMARATE, MAGNESIUM, DOCONEXENT",
+      "active_ingredient": ".ALPHA.-TOCOPHEROL ACETATE, DL-",
+      "matched_confidence": 0.88
+    }
+  },
+  "cyanocobalamin": {
+    "timestamp": "2026-03-03T06:02:45.405245+00:00",
+    "result": {
+      "standardized_name": "ASCORBIC ACID, CHOLECALCIFEROL, .ALPHA.-TOCOPHEROL ACETATE, DL-, PYRIDOXINE, FOLIC ACID, CYANOCOBALAMIN, CALCIUM, FERROUS FUMARATE, MAGNESIUM, DOCONEXENT",
+      "active_ingredient": ".ALPHA.-TOCOPHEROL ACETATE, DL-",
+      "matched_confidence": 0.88
+    }
+  },
+  "levothyroxine sodium": {
+    "timestamp": "2026-03-02T20:04:18.156092+00:00",
+    "result": {
+      "standardized_name": "LEVOTHYROXINE SODIUM",
+      "active_ingredient": "LEVOTHYROXINE SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "chloraseptic throat spray": {
+    "timestamp": "2026-02-21T10:30:36.671478+00:00",
+    "result": {
+      "standardized_name": "CHLORASEPTIC THROAT SPRAY",
+      "active_ingredient": "CHLORASEPTIC THROAT SPRAY",
+      "matched_confidence": 0.35
+    }
+  },
+  "sodium chloride 0 9": {
+    "timestamp": "2026-03-02T18:42:26.009685+00:00",
+    "result": {
+      "standardized_name": "SODIUM CHLORIDE 0 9",
+      "active_ingredient": "SODIUM CHLORIDE 0 9",
+      "matched_confidence": 0.35
+    }
+  },
+  "epoetin alfa": {
+    "timestamp": "2026-02-23T17:15:41.002020+00:00",
+    "result": {
+      "standardized_name": "EPOETIN ALFA",
+      "active_ingredient": "EPOETIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "heparin dwell": {
+    "timestamp": "2026-03-02T19:20:19.460101+00:00",
+    "result": {
+      "standardized_name": "HEPARIN DWELL",
+      "active_ingredient": "HEPARIN DWELL",
+      "matched_confidence": 0.35
+    }
+  },
+  "erythromycin 0 5 ophth oint": {
+    "timestamp": "2026-02-21T10:30:55.984425+00:00",
+    "result": {
+      "standardized_name": "ERYTHROMYCIN 0 5 OPHTH OINT",
+      "active_ingredient": "ERYTHROMYCIN 0 5 OPHTH OINT",
+      "matched_confidence": 0.35
+    }
+  },
+  "ascorbic acid cholecalciferol alpha tocopherol acetate dl pyridoxine folic acid cyanocobalamin calcium ferrous fumarate magnesium doconexent": {
+    "timestamp": "2026-02-21T10:31:01.101954+00:00",
+    "result": {
+      "standardized_name": "ASCORBIC ACID, CHOLECALCIFEROL, .ALPHA.-TOCOPHEROL ACETATE, DL-, PYRIDOXINE, FOLIC ACID, CYANOCOBALAMIN, CALCIUM, FERROUS FUMARATE, MAGNESIUM, DOCONEXENT",
+      "active_ingredient": ".ALPHA.-TOCOPHEROL ACETATE, DL-",
+      "matched_confidence": 0.88
+    }
+  },
+  "ascorbic acid sodium fluoride vitamin a and vitamin d": {
+    "timestamp": "2026-03-03T05:09:49.471947+00:00",
+    "result": {
+      "standardized_name": "ASCORBIC ACID, SODIUM FLUORIDE, VITAMIN A AND VITAMIN D",
+      "active_ingredient": "ASCORBIC ACID",
+      "matched_confidence": 0.88
+    }
+  },
+  "ferrous fumarate and polysacchride iron complex and folic acid": {
+    "timestamp": "2026-02-21T10:31:11.289635+00:00",
+    "result": {
+      "standardized_name": "FERROUS FUMARATE AND POLYSACCHRIDE IRON COMPLEX AND FOLIC ACID",
+      "active_ingredient": "ASCORBIC ACID",
+      "matched_confidence": 0.88
+    }
+  },
+  "midodrine hydrochloride": {
+    "timestamp": "2026-02-21T10:31:19.810217+00:00",
+    "result": {
+      "standardized_name": "MIDODRINE HYDROCHLORIDE",
+      "active_ingredient": "MIDODRINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "oxycodone hydrochloride": {
+    "timestamp": "2026-03-03T05:03:06.212925+00:00",
+    "result": {
+      "standardized_name": "OXYCODONE HYDROCHLORIDE",
+      "active_ingredient": "OXYCODONE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "thiamine hydrochloride": {
+    "timestamp": "2026-02-22T12:59:00.888426+00:00",
+    "result": {
+      "standardized_name": "THIAMINE HYDROCHLORIDE INJECTION, SOLUTION",
+      "active_ingredient": "THIAMINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "vitamin e and kukui nut oil soothing post shave 48h antiperspirant deodorant": {
+    "timestamp": "2026-02-21T10:31:34.228001+00:00",
+    "result": {
+      "standardized_name": "VITAMIN E AND KUKUI NUT OIL SOOTHING POST-SHAVE 48H ANTIPERSPIRANT DEODORANT",
+      "active_ingredient": "ALUMINUM SESQUICHLOROHYDRATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "clopidogrel": {
+    "timestamp": "2026-03-02T20:05:05.652546+00:00",
+    "result": {
+      "standardized_name": "CLOPIDOGREL",
+      "active_ingredient": "CLOPIDOGREL",
+      "matched_confidence": 0.95
+    }
+  },
+  "isosorbide mononitrate": {
+    "timestamp": "2026-03-02T18:32:23.189255+00:00",
+    "result": {
+      "standardized_name": "ISOSORBIDE MONONITRATE",
+      "active_ingredient": "ISOSORBIDE MONONITRATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "fluoxetine": {
+    "timestamp": "2026-03-02T19:29:18.014257+00:00",
+    "result": {
+      "standardized_name": "FLUOXETINE HYDROCHLORIDE",
+      "active_ingredient": "FLUOXETINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "gabapentin": {
+    "timestamp": "2026-03-02T20:04:38.267078+00:00",
+    "result": {
+      "standardized_name": "GABAPENTIN",
+      "active_ingredient": "GABAPENTIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "aluminum magnesium hydrox simethicone": {
+    "timestamp": "2026-03-02T18:35:02.978594+00:00",
+    "result": {
+      "standardized_name": "ALUMINUM MAGNESIUM HYDROX SIMETHICONE",
+      "active_ingredient": "ALUMINUM MAGNESIUM HYDROX SIMETHICONE",
+      "matched_confidence": 0.35
+    }
+  },
+  "hydrocodone acetaminophen": {
+    "timestamp": "2026-03-02T20:04:55.521313+00:00",
+    "result": {
+      "standardized_name": "HYDROCODONE ACETAMINOPHEN",
+      "active_ingredient": "HYDROCODONE ACETAMINOPHEN",
+      "matched_confidence": 0.35
+    }
+  },
+  "divalproex": {
+    "timestamp": "2026-03-02T20:04:51.855687+00:00",
+    "result": {
+      "standardized_name": "DIVALPROEX SODIUM",
+      "active_ingredient": "DIVALPROEX SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "lidocaine 5 patch": {
+    "timestamp": "2026-03-02T19:04:41.504090+00:00",
+    "result": {
+      "standardized_name": "LIDOCAINE 5 PATCH",
+      "active_ingredient": "LIDOCAINE 5 PATCH",
+      "matched_confidence": 0.35
+    }
+  },
+  "trazodone": {
+    "timestamp": "2026-03-02T20:04:59.276627+00:00",
+    "result": {
+      "standardized_name": "TRAZODONE HYDROCHLORIDE",
+      "active_ingredient": "TRAZODONE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "brimonidine tartrate 0 15 ophth": {
+    "timestamp": "2026-02-21T10:41:45.387027+00:00",
+    "result": {
+      "standardized_name": "BRIMONIDINE TARTRATE 0 15 OPHTH",
+      "active_ingredient": "BRIMONIDINE TARTRATE 0 15 OPHTH",
+      "matched_confidence": 0.35
+    }
+  },
+  "divalproex sodium": {
+    "timestamp": "2026-03-03T05:02:34.432008+00:00",
+    "result": {
+      "standardized_name": "DIVALPROEX SODIUM",
+      "active_ingredient": "DIVALPROEX SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "fluoxetine hydrochloride": {
+    "timestamp": "2026-03-03T05:02:39.378244+00:00",
+    "result": {
+      "standardized_name": "FLUOXETINE HYDROCHLORIDE",
+      "active_ingredient": "FLUOXETINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "pantoprazole sodium": {
+    "timestamp": "2026-03-03T05:03:12.167195+00:00",
+    "result": {
+      "standardized_name": "PANTOPRAZOLE SODIUM",
+      "active_ingredient": "PANTOPRAZOLE SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "trazodone hydrochloride": {
+    "timestamp": "2026-03-03T05:03:25.435996+00:00",
+    "result": {
+      "standardized_name": "TRAZODONE HYDROCHLORIDE",
+      "active_ingredient": "TRAZODONE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "amlodipine": {
+    "timestamp": "2026-03-02T19:20:22.890741+00:00",
+    "result": {
+      "standardized_name": "AMLODIPINE",
+      "active_ingredient": "AMLODIPINE",
+      "matched_confidence": 0.95
+    }
+  },
+  "pneumococcal 23 valent polysaccharide vaccine": {
+    "timestamp": "2026-03-02T19:32:49.811123+00:00",
+    "result": {
+      "standardized_name": "PNEUMOCOCCAL 23 VALENT POLYSACCHARIDE VACCINE",
+      "active_ingredient": "PNEUMOCOCCAL 23 VALENT POLYSACCHARIDE VACCINE",
+      "matched_confidence": 0.35
+    }
+  },
+  "potassium chloride replacement": {
+    "timestamp": "2026-03-02T20:05:16.867386+00:00",
+    "result": {
+      "standardized_name": "POTASSIUM CHLORIDE REPLACEMENT",
+      "active_ingredient": "POTASSIUM CHLORIDE REPLACEMENT",
+      "matched_confidence": 0.35
+    }
+  },
+  "fexofenadine": {
+    "timestamp": "2026-02-21T18:11:19.889324+00:00",
+    "result": {
+      "standardized_name": "FEXOFENADINE HCL",
+      "active_ingredient": "FEXOFENADINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "polyethylene glycol": {
+    "timestamp": "2026-03-02T18:46:49.252323+00:00",
+    "result": {
+      "standardized_name": "POLYETHYLENE GLYCOL 400",
+      "active_ingredient": "POLYETHYLENE GLYCOL 400",
+      "matched_confidence": 0.88
+    }
+  },
+  "d5w": {
+    "timestamp": "2026-03-02T18:33:32.541055+00:00",
+    "result": {
+      "standardized_name": "D5W",
+      "active_ingredient": "D5W",
+      "matched_confidence": 0.35
+    }
+  },
+  "mupirocin ointment 2": {
+    "timestamp": "2026-02-24T14:00:42.316945+00:00",
+    "result": {
+      "standardized_name": "MUPIROCIN OINTMENT 2",
+      "active_ingredient": "MUPIROCIN OINTMENT 2",
+      "matched_confidence": 0.35
+    }
+  },
+  "dextrose 5": {
+    "timestamp": "2026-03-02T20:05:02.442694+00:00",
+    "result": {
+      "standardized_name": "DEXTROSE 5",
+      "active_ingredient": "DEXTROSE 5",
+      "matched_confidence": 0.35
+    }
+  },
+  "insulin glargine": {
+    "timestamp": "2026-02-21T18:11:47.016137+00:00",
+    "result": {
+      "standardized_name": "INSULIN GLARGINE",
+      "active_ingredient": "INSULIN GLARGINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "fexofenadine hcl": {
+    "timestamp": "2026-02-21T18:11:53.705374+00:00",
+    "result": {
+      "standardized_name": "FEXOFENADINE HCL",
+      "active_ingredient": "FEXOFENADINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "polyethylene glycol 400": {
+    "timestamp": "2026-03-03T05:03:16.417996+00:00",
+    "result": {
+      "standardized_name": "POLYETHYLENE GLYCOL 400",
+      "active_ingredient": "POLYETHYLENE GLYCOL 400",
+      "matched_confidence": 0.88
+    }
+  },
+  "lidocaine jelly 2": {
+    "timestamp": "2026-03-02T19:04:56.396078+00:00",
+    "result": {
+      "standardized_name": "LIDOCAINE JELLY 2",
+      "active_ingredient": "LIDOCAINE JELLY 2",
+      "matched_confidence": 0.35
+    }
+  },
+  "metolazone": {
+    "timestamp": "2026-03-02T18:33:58.214657+00:00",
+    "result": {
+      "standardized_name": "METOLAZONE",
+      "active_ingredient": "METOLAZONE",
+      "matched_confidence": 0.88
+    }
+  },
+  "ipratropium albuterol neb": {
+    "timestamp": "2026-03-02T20:09:56.654762+00:00",
+    "result": {
+      "standardized_name": "IPRATROPIUM ALBUTEROL NEB",
+      "active_ingredient": "IPRATROPIUM ALBUTEROL NEB",
+      "matched_confidence": 0.35
+    }
+  },
+  "simethicone": {
+    "timestamp": "2026-03-02T18:35:14.144782+00:00",
+    "result": {
+      "standardized_name": "SIMETHICONE",
+      "active_ingredient": "DIMETHICONE",
+      "matched_confidence": 0.88
+    }
+  },
+  "tramadol": {
+    "timestamp": "2026-03-02T19:20:55.486586+00:00",
+    "result": {
+      "standardized_name": "TRAMADOL HYDROCHLORIDE",
+      "active_ingredient": "TRAMADOL HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "ciprofloxacin hcl": {
+    "timestamp": "2026-03-03T03:55:54.130506+00:00",
+    "result": {
+      "standardized_name": "CIPROFLOXACIN HCL",
+      "active_ingredient": "CIPROFLOXACIN HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "cosyntropin": {
+    "timestamp": "2026-02-21T19:24:13.377290+00:00",
+    "result": {
+      "standardized_name": "COSYNTROPIN",
+      "active_ingredient": "COSYNTROPIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "lactulose enema": {
+    "timestamp": "2026-02-21T19:24:21.211922+00:00",
+    "result": {
+      "standardized_name": "LACTULOSE ENEMA",
+      "active_ingredient": "LACTULOSE ENEMA",
+      "matched_confidence": 0.35
+    }
+  },
+  "phytonadione": {
+    "timestamp": "2026-03-02T21:07:04.992536+00:00",
+    "result": {
+      "standardized_name": "PHYTONADIONE",
+      "active_ingredient": "PHYTONADIONE",
+      "matched_confidence": 0.88
+    }
+  },
+  "sodium polystyrene sulfonate": {
+    "timestamp": "2026-03-02T19:20:12.261539+00:00",
+    "result": {
+      "standardized_name": "SODIUM POLYSTYRENE SULFONATE",
+      "active_ingredient": "SODIUM POLYSTYRENE SULFONATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "ursodiol": {
+    "timestamp": "2026-02-21T19:24:40.479835+00:00",
+    "result": {
+      "standardized_name": "URSODIOL",
+      "active_ingredient": "URSODIOL",
+      "matched_confidence": 0.88
+    }
+  },
+  "readi cat 2": {
+    "timestamp": "2026-03-02T19:04:50.673745+00:00",
+    "result": {
+      "standardized_name": "READI CAT 2",
+      "active_ingredient": "READI CAT 2",
+      "matched_confidence": 0.35
+    }
+  },
+  "ivermectin": {
+    "timestamp": "2026-02-21T19:24:46.533325+00:00",
+    "result": {
+      "standardized_name": "IVERMECTIN",
+      "active_ingredient": "IVERMECTIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "ketamine": {
+    "timestamp": "2026-02-21T19:24:55.442066+00:00",
+    "result": {
+      "standardized_name": "KETAMINE HYDROCHLORIDE",
+      "active_ingredient": "KETAMINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "oxymetazoline": {
+    "timestamp": "2026-02-23T16:28:26.186239+00:00",
+    "result": {
+      "standardized_name": "OXYMETAZOLINE HCL",
+      "active_ingredient": "OXYMETAZOLINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "ketamine hydrochloride": {
+    "timestamp": "2026-02-21T19:25:24.386816+00:00",
+    "result": {
+      "standardized_name": "KETAMINE HYDROCHLORIDE",
+      "active_ingredient": "KETAMINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "oxymetazoline hcl": {
+    "timestamp": "2026-02-21T19:25:33.913399+00:00",
+    "result": {
+      "standardized_name": "OXYMETAZOLINE HCL",
+      "active_ingredient": "OXYMETAZOLINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "tramadol hydrochloride": {
+    "timestamp": "2026-02-21T19:25:37.836171+00:00",
+    "result": {
+      "standardized_name": "TRAMADOL HYDROCHLORIDE",
+      "active_ingredient": "TRAMADOL HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "hydralazine": {
+    "timestamp": "2026-03-02T18:42:29.171882+00:00",
+    "result": {
+      "standardized_name": "HYDRALAZINE HYDROCHLORIDE",
+      "active_ingredient": "HYDRALAZINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "digoxin": {
+    "timestamp": "2026-03-02T20:12:14.152957+00:00",
+    "result": {
+      "standardized_name": "DIGOXIN",
+      "active_ingredient": "DIGOXIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "alteplase": {
+    "timestamp": "2026-03-02T18:33:20.100587+00:00",
+    "result": {
+      "standardized_name": "ALTEPLASE",
+      "active_ingredient": "ALTEPLASE",
+      "matched_confidence": 0.88
+    }
+  },
+  "phosphorus": {
+    "timestamp": "2026-03-02T19:04:47.528561+00:00",
+    "result": {
+      "standardized_name": "BAPTISIA TINCTORIA, ECHINACEA (ANGUSTIFOLIA), ADRENALINUM, ALLIUM CEPA, AMBROSIA ARTEMISIAEFOLIA, ARSENICUM ALBUM, EUPHRASIA OFFICINALIS, HISTAMINUM HYDROCHLORICUM, NATRUM MURIATICUM, NATRUM SULPHURICUM, NUX VOMICA, PHOSPHORUS, PULSATILLA (PRATENSIS), SABADILLA, SINAPIS NIGRA, SOLIDAGO VIRGAUREA, SULPHUR, WYETHIA HELENIOIDES",
+      "active_ingredient": "AMBROSIA ARTEMISIIFOLIA WHOLE",
+      "matched_confidence": 0.88
+    }
+  },
+  "baptisia tinctoria echinacea adrenalinum allium cepa ambrosia artemisiaefolia arsenicum album euphrasia officinalis histaminum hydrochloricum natrum muriaticum natrum sulphuricum nux vomica phosphorus pulsatilla sabadilla sinapis nigra solidago virgaurea sulphur wyethia helenioides": {
+    "timestamp": "2026-02-21T19:46:34.688230+00:00",
+    "result": {
+      "standardized_name": "BAPTISIA TINCTORIA ECHINACEA ADRENALINUM ALLIUM CEPA AMBROSIA ARTEMISIAEFOLIA ARSENICUM ALBUM EUPHRASIA OFFICINALIS HISTAMINUM HYDROCHLORICUM NATRUM MURIATICUM NATRUM SULPHURICUM NUX VOMICA PHOSPHORUS PULSATILLA SABADILLA SINAPIS NIGRA SOLIDAGO VIRGAUREA SULPHUR WYETHIA HELENIOIDES",
+      "active_ingredient": "BAPTISIA TINCTORIA ECHINACEA ADRENALINUM ALLIUM CEPA AMBROSIA ARTEMISIAEFOLIA ARSENICUM ALBUM EUPHRASIA OFFICINALIS HISTAMINUM HYDROCHLORICUM NATRUM MURIATICUM NATRUM SULPHURICUM NUX VOMICA PHOSPHORUS PULSATILLA SABADILLA SINAPIS NIGRA SOLIDAGO VIRGAUREA SULPHUR WYETHIA HELENIOIDES",
+      "matched_confidence": 0.35
+    }
+  },
+  "hydralazine hydrochloride": {
+    "timestamp": "2026-03-03T05:08:17.655252+00:00",
+    "result": {
+      "standardized_name": "HYDRALAZINE HYDROCHLORIDE",
+      "active_ingredient": "HYDRALAZINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "neutra phos": {
+    "timestamp": "2026-03-02T18:41:42.660623+00:00",
+    "result": {
+      "standardized_name": "NEUTRA PHOS",
+      "active_ingredient": "NEUTRA PHOS",
+      "matched_confidence": 0.35
+    }
+  },
+  "ferrous sulfate": {
+    "timestamp": "2026-02-24T08:31:31.164564+00:00",
+    "result": {
+      "standardized_name": "FERROUS SULFATE",
+      "active_ingredient": "FERROUS SULFATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "fludrocortisone acetate": {
+    "timestamp": "2026-02-21T21:37:24.076213+00:00",
+    "result": {
+      "standardized_name": "FLUDROCORTISONE ACETATE",
+      "active_ingredient": "FLUDROCORTISONE ACETATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "diltiazem extended release": {
+    "timestamp": "2026-03-02T21:06:52.632671+00:00",
+    "result": {
+      "standardized_name": "DILTIAZEM EXTENDED RELEASE",
+      "active_ingredient": "DILTIAZEM EXTENDED RELEASE",
+      "matched_confidence": 0.35
+    }
+  },
+  "albumin 5": {
+    "timestamp": "2026-03-02T21:06:55.477103+00:00",
+    "result": {
+      "standardized_name": "ALBUMIN 5",
+      "active_ingredient": "ALBUMIN 5",
+      "matched_confidence": 0.35
+    }
+  },
+  "nicardipine iv": {
+    "timestamp": "2026-02-23T18:28:47.129626+00:00",
+    "result": {
+      "standardized_name": "NICARDIPINE IV",
+      "active_ingredient": "NICARDIPINE IV",
+      "matched_confidence": 0.35
+    }
+  },
+  "0 83 sodium chloride": {
+    "timestamp": "2026-02-23T18:29:06.303851+00:00",
+    "result": {
+      "standardized_name": "0 83 SODIUM CHLORIDE",
+      "active_ingredient": "0 83 SODIUM CHLORIDE",
+      "matched_confidence": 0.35
+    }
+  },
+  "zolpidem tartrate": {
+    "timestamp": "2026-02-23T17:26:39.198734+00:00",
+    "result": {
+      "standardized_name": "ZOLPIDEM TARTRATE",
+      "active_ingredient": "ZOLPIDEM TARTRATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "clonidine": {
+    "timestamp": "2026-03-02T20:04:12.186494+00:00",
+    "result": {
+      "standardized_name": "CLONIDINE HYDROCHLORIDE",
+      "active_ingredient": "CLONIDINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "haloperidol": {
+    "timestamp": "2026-03-02T19:32:36.992275+00:00",
+    "result": {
+      "standardized_name": "HALOPERIDOL",
+      "active_ingredient": "HALOPERIDOL",
+      "matched_confidence": 0.88
+    }
+  },
+  "multivitamin iv": {
+    "timestamp": "2026-02-23T18:28:20.953502+00:00",
+    "result": {
+      "standardized_name": "MULTIVITAMIN IV",
+      "active_ingredient": "MULTIVITAMIN IV",
+      "matched_confidence": 0.35
+    }
+  },
+  "amantadine": {
+    "timestamp": "2026-02-22T09:31:15.476213+00:00",
+    "result": {
+      "standardized_name": "AMANTADINE HYDROCHLORIDE",
+      "active_ingredient": "AMANTADINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "racepinephrine": {
+    "timestamp": "2026-02-22T09:31:26.378181+00:00",
+    "result": {
+      "standardized_name": "RACEPINEPHRINE",
+      "active_ingredient": "RACEPINEPHRINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "amino acids 5 dextrose 15": {
+    "timestamp": "2026-02-22T09:31:46.370278+00:00",
+    "result": {
+      "standardized_name": "AMINO ACIDS 5 DEXTROSE 15",
+      "active_ingredient": "AMINO ACIDS 5 DEXTROSE 15",
+      "matched_confidence": 0.35
+    }
+  },
+  "dexamethasone": {
+    "timestamp": "2026-03-02T18:41:51.538646+00:00",
+    "result": {
+      "standardized_name": "DEXAMETHASONE",
+      "active_ingredient": "DEXAMETHASONE",
+      "matched_confidence": 0.88
+    }
+  },
+  "pancrelipase 5000": {
+    "timestamp": "2026-02-22T09:31:57.256152+00:00",
+    "result": {
+      "standardized_name": "PANCRELIPASE 5000",
+      "active_ingredient": "PANCRELIPASE 5000",
+      "matched_confidence": 0.35
+    }
+  },
+  "potassium phosphate": {
+    "timestamp": "2026-03-02T19:05:02.386071+00:00",
+    "result": {
+      "standardized_name": "POTASSIUM PHOSPHATE, MONOBASIC",
+      "active_ingredient": "POTASSIUM PHOSPHATE, MONOBASIC",
+      "matched_confidence": 0.88
+    }
+  },
+  "benztropine mesylate": {
+    "timestamp": "2026-02-22T09:32:07.170202+00:00",
+    "result": {
+      "standardized_name": "BENZTROPINE MESYLATE",
+      "active_ingredient": "BENZTROPINE MESYLATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "ipratropium bromide mdi": {
+    "timestamp": "2026-02-24T08:30:32.605795+00:00",
+    "result": {
+      "standardized_name": "IPRATROPIUM BROMIDE MDI",
+      "active_ingredient": "IPRATROPIUM BROMIDE MDI",
+      "matched_confidence": 0.35
+    }
+  },
+  "0 45 sodium chloride": {
+    "timestamp": "2026-03-02T19:05:08.507473+00:00",
+    "result": {
+      "standardized_name": "0 45 SODIUM CHLORIDE",
+      "active_ingredient": "0 45 SODIUM CHLORIDE",
+      "matched_confidence": 0.35
+    }
+  },
+  "d5 1 2ns": {
+    "timestamp": "2026-03-02T18:46:40.197717+00:00",
+    "result": {
+      "standardized_name": "D5 1 2NS",
+      "active_ingredient": "D5 1 2NS",
+      "matched_confidence": 0.35
+    }
+  },
+  "amantadine hydrochloride": {
+    "timestamp": "2026-02-22T09:32:34.592959+00:00",
+    "result": {
+      "standardized_name": "AMANTADINE HYDROCHLORIDE",
+      "active_ingredient": "AMANTADINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "clonidine hydrochloride": {
+    "timestamp": "2026-03-03T05:02:25.070273+00:00",
+    "result": {
+      "standardized_name": "CLONIDINE HYDROCHLORIDE",
+      "active_ingredient": "CLONIDINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "potassium phosphate monobasic": {
+    "timestamp": "2026-03-03T06:02:59.715146+00:00",
+    "result": {
+      "standardized_name": "POTASSIUM PHOSPHATE, MONOBASIC",
+      "active_ingredient": "POTASSIUM PHOSPHATE, MONOBASIC",
+      "matched_confidence": 0.88
+    }
+  },
+  "pregabalin": {
+    "timestamp": "2026-03-02T21:06:46.357465+00:00",
+    "result": {
+      "standardized_name": "PREGABALIN",
+      "active_ingredient": "PREGABALIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "esmolol": {
+    "timestamp": "2026-03-02T21:06:49.771480+00:00",
+    "result": {
+      "standardized_name": "ESMOLOL HYDROCHLORIDE",
+      "active_ingredient": "ESMOLOL HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "magnesium citrate": {
+    "timestamp": "2026-03-02T20:04:42.132772+00:00",
+    "result": {
+      "standardized_name": "MAGNESIUM CITRATE",
+      "active_ingredient": "MAGNESIUM CITRATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "neomycin sulfate": {
+    "timestamp": "2026-03-02T21:06:58.780441+00:00",
+    "result": {
+      "standardized_name": "BACITRACIN ZINC, NEOMYCIN SULFATE, POLYMYXIN B SULFATE",
+      "active_ingredient": "BACITRACIN ZINC",
+      "matched_confidence": 0.88
+    }
+  },
+  "erythromycin": {
+    "timestamp": "2026-03-02T21:07:02.066131+00:00",
+    "result": {
+      "standardized_name": "ERYTHROMYCIN",
+      "active_ingredient": "ERYTHROMYCIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "aquaphor ointment": {
+    "timestamp": "2026-03-02T21:07:07.888405+00:00",
+    "result": {
+      "standardized_name": "AQUAPHOR OINTMENT",
+      "active_ingredient": "AQUAPHOR OINTMENT",
+      "matched_confidence": 0.35
+    }
+  },
+  "citalopram": {
+    "timestamp": "2026-03-02T21:07:14.717301+00:00",
+    "result": {
+      "standardized_name": "CITALOPRAM HYDROBROMIDE",
+      "active_ingredient": "CITALOPRAM HYDROBROMIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "omeprazole": {
+    "timestamp": "2026-03-02T18:32:45.317601+00:00",
+    "result": {
+      "standardized_name": "OMEPRAZOLE",
+      "active_ingredient": "OMEPRAZOLE",
+      "matched_confidence": 0.88
+    }
+  },
+  "enoxaparin sodium": {
+    "timestamp": "2026-03-02T19:32:43.680250+00:00",
+    "result": {
+      "standardized_name": "ENOXAPARIN SODIUM",
+      "active_ingredient": "ENOXAPARIN SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "metamucil fiber singles": {
+    "timestamp": "2026-03-02T21:07:17.820534+00:00",
+    "result": {
+      "standardized_name": "METAMUCIL FIBER SINGLES",
+      "active_ingredient": "METAMUCIL FIBER SINGLES",
+      "matched_confidence": 0.35
+    }
+  },
+  "bacitracin zinc neomycin sulfate polymyxin b sulfate": {
+    "timestamp": "2026-02-22T09:59:41.442489+00:00",
+    "result": {
+      "standardized_name": "BACITRACIN ZINC, NEOMYCIN SULFATE, POLYMYXIN B SULFATE",
+      "active_ingredient": "BACITRACIN ZINC",
+      "matched_confidence": 0.88
+    }
+  },
+  "esmolol hydrochloride": {
+    "timestamp": "2026-02-22T09:59:52.242315+00:00",
+    "result": {
+      "standardized_name": "ESMOLOL HYDROCHLORIDE",
+      "active_ingredient": "ESMOLOL HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "alprazolam": {
+    "timestamp": "2026-03-02T18:34:07.239344+00:00",
+    "result": {
+      "standardized_name": "ALPRAZOLAM",
+      "active_ingredient": "ALPRAZOLAM",
+      "matched_confidence": 0.88
+    }
+  },
+  "ampicillin sulbactam": {
+    "timestamp": "2026-03-03T05:00:59.547330+00:00",
+    "result": {
+      "standardized_name": "AMPICILLIN SULBACTAM",
+      "active_ingredient": "AMPICILLIN SULBACTAM",
+      "matched_confidence": 0.35
+    }
+  },
+  "guaifenesin dextromethorphan": {
+    "timestamp": "2026-03-02T20:05:23.753439+00:00",
+    "result": {
+      "standardized_name": "GUAIFENESIN, DEXTROMETHORPHAN HBR",
+      "active_ingredient": "DEXTROMETHORPHAN HYDROBROMIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "guaifenesin er": {
+    "timestamp": "2026-03-03T05:01:04.058368+00:00",
+    "result": {
+      "standardized_name": "GUAIFENESIN ER",
+      "active_ingredient": "GUAIFENESIN ER",
+      "matched_confidence": 0.35
+    }
+  },
+  "miconazole nitrate vag cream 2": {
+    "timestamp": "2026-03-03T05:01:08.469517+00:00",
+    "result": {
+      "standardized_name": "MICONAZOLE NITRATE VAG CREAM 2",
+      "active_ingredient": "MICONAZOLE NITRATE VAG CREAM 2",
+      "matched_confidence": 0.35
+    }
+  },
+  "escitalopram oxalate": {
+    "timestamp": "2026-03-03T05:01:13.358265+00:00",
+    "result": {
+      "standardized_name": "ESCITALOPRAM OXALATE",
+      "active_ingredient": "ESCITALOPRAM OXALATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "morphine sulfate ml": {
+    "timestamp": "2026-03-03T05:01:17.791669+00:00",
+    "result": {
+      "standardized_name": "MORPHINE SULFATE ML",
+      "active_ingredient": "MORPHINE SULFATE ML",
+      "matched_confidence": 0.35
+    }
+  },
+  "buspirone": {
+    "timestamp": "2026-03-03T05:01:22.487828+00:00",
+    "result": {
+      "standardized_name": "BUSPIRONE HYDROCHLORIDE",
+      "active_ingredient": "BUSPIRONE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "buspirone hydrochloride": {
+    "timestamp": "2026-03-03T05:01:26.817813+00:00",
+    "result": {
+      "standardized_name": "BUSPIRONE HYDROCHLORIDE",
+      "active_ingredient": "BUSPIRONE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "guaifenesin dextromethorphan hbr": {
+    "timestamp": "2026-03-03T05:01:31.080188+00:00",
+    "result": {
+      "standardized_name": "GUAIFENESIN, DEXTROMETHORPHAN HBR",
+      "active_ingredient": "DEXTROMETHORPHAN HYDROBROMIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "captopril": {
+    "timestamp": "2026-03-02T20:12:26.976491+00:00",
+    "result": {
+      "standardized_name": "CAPTOPRIL AND HYDROCHLOROTHIAZIDE",
+      "active_ingredient": "CAPTOPRIL",
+      "matched_confidence": 0.88
+    }
+  },
+  "clonidine patch 0 24 hr": {
+    "timestamp": "2026-02-23T18:28:13.833915+00:00",
+    "result": {
+      "standardized_name": "CLONIDINE PATCH 0 24 HR",
+      "active_ingredient": "CLONIDINE PATCH 0 24 HR",
+      "matched_confidence": 0.35
+    }
+  },
+  "labetalol": {
+    "timestamp": "2026-02-22T12:58:21.374793+00:00",
+    "result": {
+      "standardized_name": "LABETALOL HYDROCHLORIDE",
+      "active_ingredient": "LABETALOL HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "moviprep": {
+    "timestamp": "2026-03-02T20:04:45.328369+00:00",
+    "result": {
+      "standardized_name": "MOVIPREP",
+      "active_ingredient": "MOVIPREP",
+      "matched_confidence": 0.35
+    }
+  },
+  "olanzapine": {
+    "timestamp": "2026-03-02T18:32:09.871139+00:00",
+    "result": {
+      "standardized_name": "OLANZAPINE",
+      "active_ingredient": "OLANZAPINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "carvedilol": {
+    "timestamp": "2026-02-22T12:58:40.920501+00:00",
+    "result": {
+      "standardized_name": "CARVEDILOL",
+      "active_ingredient": "CARVEDILOL",
+      "matched_confidence": 0.88
+    }
+  },
+  "d5ns": {
+    "timestamp": "2026-02-22T12:58:47.551665+00:00",
+    "result": {
+      "standardized_name": "D5NS",
+      "active_ingredient": "D5NS",
+      "matched_confidence": 0.35
+    }
+  },
+  "captopril and hydrochlorothiazide": {
+    "timestamp": "2026-03-03T05:08:07.774805+00:00",
+    "result": {
+      "standardized_name": "CAPTOPRIL AND HYDROCHLOROTHIAZIDE",
+      "active_ingredient": "CAPTOPRIL",
+      "matched_confidence": 0.88
+    }
+  },
+  "labetalol hydrochloride": {
+    "timestamp": "2026-02-22T12:58:55.569130+00:00",
+    "result": {
+      "standardized_name": "LABETALOL HYDROCHLORIDE",
+      "active_ingredient": "LABETALOL HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "acyclovir": {
+    "timestamp": "2026-03-02T20:04:24.766892+00:00",
+    "result": {
+      "standardized_name": "ACYCLOVIR",
+      "active_ingredient": "ACYCLOVIR",
+      "matched_confidence": 0.88
+    }
+  },
+  "filgrastim": {
+    "timestamp": "2026-02-22T13:12:13.228016+00:00",
+    "result": {
+      "standardized_name": "FILGRASTIM-TXID",
+      "active_ingredient": "FILGRASTIM",
+      "matched_confidence": 0.88
+    }
+  },
+  "prednisolone acetate 1 ophth susp": {
+    "timestamp": "2026-02-22T13:12:15.974281+00:00",
+    "result": {
+      "standardized_name": "PREDNISOLONE ACETATE 1 OPHTH SUSP",
+      "active_ingredient": "PREDNISOLONE ACETATE 1 OPHTH SUSP",
+      "matched_confidence": 0.35
+    }
+  },
+  "cytarabine": {
+    "timestamp": "2026-02-22T13:12:19.042018+00:00",
+    "result": {
+      "standardized_name": "CYTARABINE",
+      "active_ingredient": "CYTARABINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "caphosol": {
+    "timestamp": "2026-02-22T13:12:28.551890+00:00",
+    "result": {
+      "standardized_name": "CAPHOSOL",
+      "active_ingredient": "CAPHOSOL",
+      "matched_confidence": 0.35
+    }
+  },
+  "lidocaine 2": {
+    "timestamp": "2026-02-22T13:12:34.504825+00:00",
+    "result": {
+      "standardized_name": "LIDOCAINE 2",
+      "active_ingredient": "LIDOCAINE 2",
+      "matched_confidence": 0.35
+    }
+  },
+  "micafungin": {
+    "timestamp": "2026-02-22T13:12:40.247248+00:00",
+    "result": {
+      "standardized_name": "MICAFUNGIN",
+      "active_ingredient": "MICAFUNGIN SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "thrombin": {
+    "timestamp": "2026-02-22T13:12:47.406814+00:00",
+    "result": {
+      "standardized_name": "THROMBIN HUMAN AND FIBRINOGEN",
+      "active_ingredient": "FIBRINOGEN HUMAN",
+      "matched_confidence": 0.88
+    }
+  },
+  "sodium glycerophosphate": {
+    "timestamp": "2026-03-02T19:32:59.298992+00:00",
+    "result": {
+      "standardized_name": "SODIUM GLYCEROPHOSPHATE",
+      "active_ingredient": "SODIUM GLYCEROPHOSPHATE",
+      "matched_confidence": 0.35
+    }
+  },
+  "daunorubicin": {
+    "timestamp": "2026-02-22T13:12:55.183082+00:00",
+    "result": {
+      "standardized_name": "DAUNORUBICIN HYDROCHLORIDE",
+      "active_ingredient": "DAUNORUBICIN HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "maalox diphenhydramine lidocaine": {
+    "timestamp": "2026-02-22T13:13:08.202495+00:00",
+    "result": {
+      "standardized_name": "MAALOX DIPHENHYDRAMINE LIDOCAINE",
+      "active_ingredient": "MAALOX DIPHENHYDRAMINE LIDOCAINE",
+      "matched_confidence": 0.35
+    }
+  },
+  "potassium chl 20 meq d5 1 2 ns": {
+    "timestamp": "2026-03-02T18:46:37.222180+00:00",
+    "result": {
+      "standardized_name": "POTASSIUM CHL 20 MEQ D5 1 2 NS",
+      "active_ingredient": "POTASSIUM CHL 20 MEQ D5 1 2 NS",
+      "matched_confidence": 0.35
+    }
+  },
+  "methylnaltrexone": {
+    "timestamp": "2026-02-22T13:21:41.432538+00:00",
+    "result": {
+      "standardized_name": "METHYLNALTREXONE BROMIDE",
+      "active_ingredient": "METHYLNALTREXONE BROMIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "multivitamins": {
+    "timestamp": "2026-03-02T18:46:43.182645+00:00",
+    "result": {
+      "standardized_name": "MULTIVITAMINS, SODIUM FLUORIDE 0.5 MG",
+      "active_ingredient": ".ALPHA.-TOCOPHEROL ACETATE, DL-",
+      "matched_confidence": 0.88
+    }
+  },
+  "dronabinol": {
+    "timestamp": "2026-02-22T13:21:52.189727+00:00",
+    "result": {
+      "standardized_name": "DRONABINOL",
+      "active_ingredient": "DRONABINOL",
+      "matched_confidence": 0.88
+    }
+  },
+  "ferrous gluconate": {
+    "timestamp": "2026-02-22T13:21:55.807888+00:00",
+    "result": {
+      "standardized_name": "ASCORBIC ACID, CHOLECALCIFEROL, THIAMINE, PYRIDOXAL PHOSPHATE, FOLIC ACID, METHYLCOBALAMIN, CALCIUM CARBONATE, FERROUS GLUCONATE, POTASSIUM IODIDE",
+      "active_ingredient": "ASCORBIC ACID",
+      "matched_confidence": 0.88
+    }
+  },
+  "acetazolamide sodium": {
+    "timestamp": "2026-02-24T08:31:48.486303+00:00",
+    "result": {
+      "standardized_name": "ACETAZOLAMIDE SODIUM",
+      "active_ingredient": "ACETAZOLAMIDE SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "ruxolitinib": {
+    "timestamp": "2026-02-22T13:47:14.526525+00:00",
+    "result": {
+      "standardized_name": "RUXOLITINIB",
+      "active_ingredient": "RUXOLITINIB PHOSPHATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "oxycodone sr": {
+    "timestamp": "2026-02-22T13:47:38.452560+00:00",
+    "result": {
+      "standardized_name": "OXYCODONE SR",
+      "active_ingredient": "OXYCODONE SR",
+      "matched_confidence": 0.35
+    }
+  },
+  "hydroxyurea": {
+    "timestamp": "2026-02-22T13:47:48.452184+00:00",
+    "result": {
+      "standardized_name": "HYDROXYUREA",
+      "active_ingredient": "HYDROXYUREA",
+      "matched_confidence": 0.35
+    }
+  },
+  "sevelamer carbonate": {
+    "timestamp": "2026-03-02T19:19:59.428583+00:00",
+    "result": {
+      "standardized_name": "SEVELAMER CARBONATE",
+      "active_ingredient": "SEVELAMER CARBONATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "rasburicase": {
+    "timestamp": "2026-02-22T13:48:01.566038+00:00",
+    "result": {
+      "standardized_name": "RASBURICASE",
+      "active_ingredient": "RASBURICASE",
+      "matched_confidence": 0.88
+    }
+  },
+  "clonazepam": {
+    "timestamp": "2026-03-02T20:09:42.555161+00:00",
+    "result": {
+      "standardized_name": "CLONAZEPAM",
+      "active_ingredient": "CLONAZEPAM",
+      "matched_confidence": 0.88
+    }
+  },
+  "simvastatin": {
+    "timestamp": "2026-02-23T17:26:50.204122+00:00",
+    "result": {
+      "standardized_name": "SIMVASTATIN",
+      "active_ingredient": "SIMVASTATIN",
+      "matched_confidence": 0.95
+    }
+  },
+  "prednisone": {
+    "timestamp": "2026-03-02T19:33:16.377896+00:00",
+    "result": {
+      "standardized_name": "PREDNISONE",
+      "active_ingredient": "PREDNISONE",
+      "matched_confidence": 0.88
+    }
+  },
+  "methadone": {
+    "timestamp": "2026-02-22T14:55:19.890895+00:00",
+    "result": {
+      "standardized_name": "METHADONE",
+      "active_ingredient": "METHADONE",
+      "matched_confidence": 0.35
+    }
+  },
+  "chlorthalidone": {
+    "timestamp": "2026-02-22T14:55:27.858686+00:00",
+    "result": {
+      "standardized_name": "CHLORTHALIDONE",
+      "active_ingredient": "CHLORTHALIDONE",
+      "matched_confidence": 0.88
+    }
+  },
+  "nystatin oral suspension": {
+    "timestamp": "2026-02-23T18:28:27.363505+00:00",
+    "result": {
+      "standardized_name": "NYSTATIN ORAL SUSPENSION",
+      "active_ingredient": "NYSTATIN ORAL SUSPENSION",
+      "matched_confidence": 0.35
+    }
+  },
+  "fleet enema": {
+    "timestamp": "2026-03-02T20:04:34.988995+00:00",
+    "result": {
+      "standardized_name": "FLEET ENEMA",
+      "active_ingredient": "FLEET ENEMA",
+      "matched_confidence": 0.35
+    }
+  },
+  "zinc sulfate": {
+    "timestamp": "2026-02-22T14:56:17.635327+00:00",
+    "result": {
+      "standardized_name": "TETRAHYDROZOLINE HCL, ZINC SULFATE",
+      "active_ingredient": "TETRAHYDROZOLINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "cepacol": {
+    "timestamp": "2026-03-02T20:05:20.143793+00:00",
+    "result": {
+      "standardized_name": "CEPACOL",
+      "active_ingredient": "CEPACOL",
+      "matched_confidence": 0.35
+    }
+  },
+  "nystatin": {
+    "timestamp": "2026-02-22T14:56:22.453353+00:00",
+    "result": {
+      "standardized_name": "NYSTATIN",
+      "active_ingredient": "NYSTATIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "tizanidine": {
+    "timestamp": "2026-02-22T14:56:25.057251+00:00",
+    "result": {
+      "standardized_name": "TIZANIDINE",
+      "active_ingredient": "TIZANIDINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "naproxen": {
+    "timestamp": "2026-02-22T14:56:25.076405+00:00",
+    "result": {
+      "standardized_name": "NAPROXEN",
+      "active_ingredient": "NAPROXEN",
+      "matched_confidence": 0.95
+    }
+  },
+  "vitamin a": {
+    "timestamp": "2026-02-22T14:56:28.429274+00:00",
+    "result": {
+      "standardized_name": "ASCORBIC ACID, SODIUM FLUORIDE, VITAMIN A AND VITAMIN D",
+      "active_ingredient": "ASCORBIC ACID",
+      "matched_confidence": 0.88
+    }
+  },
+  "pamidronate": {
+    "timestamp": "2026-02-22T14:56:31.348670+00:00",
+    "result": {
+      "standardized_name": "PAMIDRONATE DISODIUM",
+      "active_ingredient": "PAMIDRONATE DISODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "carboplatin": {
+    "timestamp": "2026-02-22T14:56:40.174334+00:00",
+    "result": {
+      "standardized_name": "CARBOPLATIN",
+      "active_ingredient": "CARBOPLATIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "levetiracetam oral": {
+    "timestamp": "2026-02-23T18:29:22.810568+00:00",
+    "result": {
+      "standardized_name": "LEVETIRACETAM ORAL",
+      "active_ingredient": "LEVETIRACETAM",
+      "matched_confidence": 0.88
+    }
+  },
+  "levetiracetam": {
+    "timestamp": "2026-03-02T18:42:05.283372+00:00",
+    "result": {
+      "standardized_name": "LEVETIRACETAM",
+      "active_ingredient": "LEVETIRACETAM",
+      "matched_confidence": 0.88
+    }
+  },
+  "succinylcholine": {
+    "timestamp": "2026-02-24T08:30:16.324855+00:00",
+    "result": {
+      "standardized_name": "SUCCINYLCHOLINE CHLORIDE",
+      "active_ingredient": "SUCCINYLCHOLINE CHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "oxycodone liquid": {
+    "timestamp": "2026-02-23T16:27:59.087533+00:00",
+    "result": {
+      "standardized_name": "OXYCODONE LIQUID",
+      "active_ingredient": "OXYCODONE LIQUID",
+      "matched_confidence": 0.35
+    }
+  },
+  "acetazolamide": {
+    "timestamp": "2026-02-22T15:16:45.414721+00:00",
+    "result": {
+      "standardized_name": "ACETAZOLAMIDE",
+      "active_ingredient": "ACETAZOLAMIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "diphenhydramine": {
+    "timestamp": "2026-03-02T19:20:36.159331+00:00",
+    "result": {
+      "standardized_name": "DIPHENHYDRAMINE HCL",
+      "active_ingredient": "DIPHENHYDRAMINE HCL",
+      "matched_confidence": 0.88
+    }
+  },
+  "gastroview": {
+    "timestamp": "2026-03-02T19:04:53.529556+00:00",
+    "result": {
+      "standardized_name": "GASTROVIEW",
+      "active_ingredient": "GASTROVIEW",
+      "matched_confidence": 0.35
+    }
+  },
+  "plasmalyte": {
+    "timestamp": "2026-02-22T15:17:05.590747+00:00",
+    "result": {
+      "standardized_name": "PLASMALYTE",
+      "active_ingredient": "PLASMALYTE",
+      "matched_confidence": 0.35
+    }
+  },
+  "clobetasol propionate 0 05 cream": {
+    "timestamp": "2026-02-22T15:17:09.310317+00:00",
+    "result": {
+      "standardized_name": "CLOBETASOL PROPIONATE 0 05 CREAM",
+      "active_ingredient": "CLOBETASOL PROPIONATE 0 05 CREAM",
+      "matched_confidence": 0.35
+    }
+  },
+  "hyoscyamine": {
+    "timestamp": "2026-02-24T08:29:46.644592+00:00",
+    "result": {
+      "standardized_name": "HYOSCYAMINE SULFATE",
+      "active_ingredient": "HYOSCYAMINE SULFATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "ondansetron odt": {
+    "timestamp": "2026-02-22T16:17:34.130509+00:00",
+    "result": {
+      "standardized_name": "ONDANSETRON ODT",
+      "active_ingredient": "ONDANSETRON ODT",
+      "matched_confidence": 0.35
+    }
+  },
+  "ferric gluconate": {
+    "timestamp": "2026-02-22T16:17:50.108807+00:00",
+    "result": {
+      "standardized_name": "SODIUM FERRIC GLUCONATE COMPLEX",
+      "active_ingredient": "SODIUM FERRIC GLUCONATE COMPLEX",
+      "matched_confidence": 0.88
+    }
+  },
+  "nf ertapenem sodium": {
+    "timestamp": "2026-02-22T16:52:36.421300+00:00",
+    "result": {
+      "standardized_name": "NF ERTAPENEM SODIUM",
+      "active_ingredient": "NF ERTAPENEM SODIUM",
+      "matched_confidence": 0.35
+    }
+  },
+  "ceftazidime": {
+    "timestamp": "2026-03-02T19:20:33.315387+00:00",
+    "result": {
+      "standardized_name": "CEFTAZIDIME",
+      "active_ingredient": "CEFTAZIDIME",
+      "matched_confidence": 0.88
+    }
+  },
+  "valproic acid": {
+    "timestamp": "2026-02-22T17:56:59.048488+00:00",
+    "result": {
+      "standardized_name": "VALPROIC ACID",
+      "active_ingredient": "VALPROIC ACID",
+      "matched_confidence": 0.88
+    }
+  },
+  "artificial tear ointment": {
+    "timestamp": "2026-02-24T08:30:56.176868+00:00",
+    "result": {
+      "standardized_name": "ARTIFICIAL TEAR OINTMENT",
+      "active_ingredient": "ARTIFICIAL TEAR OINTMENT",
+      "matched_confidence": 0.35
+    }
+  },
+  "click change to choose a base": {
+    "timestamp": "2026-03-02T20:09:38.389938+00:00",
+    "result": {
+      "standardized_name": "CLICK CHANGE TO CHOOSE A BASE",
+      "active_ingredient": "CLICK CHANGE TO CHOOSE A BASE",
+      "matched_confidence": 0.35
+    }
+  },
+  "perphenazine": {
+    "timestamp": "2026-03-02T20:09:46.287613+00:00",
+    "result": {
+      "standardized_name": "PERPHENAZINE",
+      "active_ingredient": "PERPHENAZINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "prazosin": {
+    "timestamp": "2026-03-02T20:09:49.163002+00:00",
+    "result": {
+      "standardized_name": "PRAZOSIN HYDROCHLORIDE",
+      "active_ingredient": "PRAZOSIN HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "ziprasidone hydrochloride": {
+    "timestamp": "2026-03-02T20:04:21.537173+00:00",
+    "result": {
+      "standardized_name": "ZIPRASIDONE HYDROCHLORIDE",
+      "active_ingredient": "ZIPRASIDONE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "topiramate": {
+    "timestamp": "2026-03-02T18:32:54.691858+00:00",
+    "result": {
+      "standardized_name": "TOPIRAMATE",
+      "active_ingredient": "TOPIRAMATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "lansoprazole oral disintegrating": {
+    "timestamp": "2026-03-02T20:10:03.837050+00:00",
+    "result": {
+      "standardized_name": "LANSOPRAZOLE ORAL DISINTEGRATING",
+      "active_ingredient": "LANSOPRAZOLE ORAL DISINTEGRATING",
+      "matched_confidence": 0.35
+    }
+  },
+  "acetylcysteine": {
+    "timestamp": "2026-03-02T20:10:24.274804+00:00",
+    "result": {
+      "standardized_name": "ACETYLCYSTEINE",
+      "active_ingredient": "ACETYLCYSTEINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "mirtazapine": {
+    "timestamp": "2026-03-03T05:09:26.724227+00:00",
+    "result": {
+      "standardized_name": "MIRTAZAPINE",
+      "active_ingredient": "MIRTAZAPINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "methylphenidate": {
+    "timestamp": "2026-02-22T19:35:12.986828+00:00",
+    "result": {
+      "standardized_name": "METHYLPHENIDATE HYDROCHLORIDE",
+      "active_ingredient": "METHYLPHENIDATE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "lidocaine prilocaine": {
+    "timestamp": "2026-02-22T19:35:55.048318+00:00",
+    "result": {
+      "standardized_name": "LIDOCAINE, PRILOCAINE",
+      "active_ingredient": "LIDOCAINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "triamcinolone acetonide 0 025 cream": {
+    "timestamp": "2026-02-22T19:35:57.465838+00:00",
+    "result": {
+      "standardized_name": "TRIAMCINOLONE ACETONIDE 0 025 CREAM",
+      "active_ingredient": "TRIAMCINOLONE ACETONIDE 0 025 CREAM",
+      "matched_confidence": 0.35
+    }
+  },
+  "sulfameth trimethoprim ss": {
+    "timestamp": "2026-03-02T18:46:46.143877+00:00",
+    "result": {
+      "standardized_name": "SULFAMETH TRIMETHOPRIM SS",
+      "active_ingredient": "SULFAMETH TRIMETHOPRIM SS",
+      "matched_confidence": 0.35
+    }
+  },
+  "nadolol": {
+    "timestamp": "2026-03-02T19:04:59.353020+00:00",
+    "result": {
+      "standardized_name": "NADOLOL",
+      "active_ingredient": "NADOLOL",
+      "matched_confidence": 0.88
+    }
+  },
+  "scopolamine patch": {
+    "timestamp": "2026-03-02T19:32:52.625640+00:00",
+    "result": {
+      "standardized_name": "SCOPOLAMINE PATCH",
+      "active_ingredient": "SCOPOLAMINE PATCH",
+      "matched_confidence": 0.35
+    }
+  },
+  "milrinone": {
+    "timestamp": "2026-03-02T18:33:28.460701+00:00",
+    "result": {
+      "standardized_name": "MILRINONE LACTATE",
+      "active_ingredient": "MILRINONE LACTATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "phenytoin": {
+    "timestamp": "2026-02-23T06:39:59.822908+00:00",
+    "result": {
+      "standardized_name": "PHENYTOIN SODIUM",
+      "active_ingredient": "PHENYTOIN SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "phenytoin sodium": {
+    "timestamp": "2026-02-23T06:40:27.572777+00:00",
+    "result": {
+      "standardized_name": "PHENYTOIN SODIUM",
+      "active_ingredient": "PHENYTOIN SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "sulfameth trimethoprim ds": {
+    "timestamp": "2026-02-23T06:40:45.805260+00:00",
+    "result": {
+      "standardized_name": "SULFAMETH TRIMETHOPRIM DS",
+      "active_ingredient": "SULFAMETH TRIMETHOPRIM DS",
+      "matched_confidence": 0.35
+    }
+  },
+  "fosphenytoin": {
+    "timestamp": "2026-02-23T06:41:19.698983+00:00",
+    "result": {
+      "standardized_name": "FOSPHENYTOIN SODIUM",
+      "active_ingredient": "FOSPHENYTOIN SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "nitroglycerin ointment 2": {
+    "timestamp": "2026-02-23T06:41:40.383916+00:00",
+    "result": {
+      "standardized_name": "NITROGLYCERIN OINTMENT 2",
+      "active_ingredient": "NITROGLYCERIN OINTMENT 2",
+      "matched_confidence": 0.35
+    }
+  },
+  "sulfamethoxazole trimethoprim": {
+    "timestamp": "2026-02-23T06:41:50.435560+00:00",
+    "result": {
+      "standardized_name": "SULFAMETHOXAZOLE, TRIMETHOPRIM",
+      "active_ingredient": "SULFAMETHOXAZOLE",
+      "matched_confidence": 0.88
+    }
+  },
+  "bupropion": {
+    "timestamp": "2026-03-03T03:55:48.759827+00:00",
+    "result": {
+      "standardized_name": "BUPROPION HYDROCHLORIDE",
+      "active_ingredient": "BUPROPION HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "lidocaine viscous 2": {
+    "timestamp": "2026-02-23T08:22:51.221877+00:00",
+    "result": {
+      "standardized_name": "LIDOCAINE VISCOUS 2",
+      "active_ingredient": "LIDOCAINE VISCOUS 2",
+      "matched_confidence": 0.35
+    }
+  },
+  "verapamil sr": {
+    "timestamp": "2026-02-23T08:23:15.430387+00:00",
+    "result": {
+      "standardized_name": "VERAPAMIL SR",
+      "active_ingredient": "VERAPAMIL SR",
+      "matched_confidence": 0.35
+    }
+  },
+  "hydroxychloroquine sulfate": {
+    "timestamp": "2026-02-23T08:23:21.819686+00:00",
+    "result": {
+      "standardized_name": "HYDROXYCHLOROQUINE SULFATE",
+      "active_ingredient": "HYDROXYCHLOROQUINE SULFATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "tacrolimus": {
+    "timestamp": "2026-02-23T10:38:52.128932+00:00",
+    "result": {
+      "standardized_name": "TACROLIMUS EXTENDED-RELEASE CAPSULES",
+      "active_ingredient": "TACROLIMUS",
+      "matched_confidence": 0.88
+    }
+  },
+  "voriconazole": {
+    "timestamp": "2026-02-23T10:38:56.637138+00:00",
+    "result": {
+      "standardized_name": "VORICONAZOLE",
+      "active_ingredient": "VORICONAZOLE",
+      "matched_confidence": 0.88
+    }
+  },
+  "sucralfate": {
+    "timestamp": "2026-03-02T20:05:05.642612+00:00",
+    "result": {
+      "standardized_name": "SUCRALFATE",
+      "active_ingredient": "SUCRALFATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "colchicine": {
+    "timestamp": "2026-03-03T05:02:07.458902+00:00",
+    "result": {
+      "standardized_name": "COLCHICINE",
+      "active_ingredient": "COLCHICINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "rivaroxaban": {
+    "timestamp": "2026-03-02T20:05:09.796969+00:00",
+    "result": {
+      "standardized_name": "RIVAROXABAN",
+      "active_ingredient": "RIVAROXABAN",
+      "matched_confidence": 0.95
+    }
+  },
+  "fenofibrate": {
+    "timestamp": "2026-03-02T20:04:32.101804+00:00",
+    "result": {
+      "standardized_name": "FENOFIBRATE",
+      "active_ingredient": "FENOFIBRATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "ibrutinib": {
+    "timestamp": "2026-03-03T05:02:16.589930+00:00",
+    "result": {
+      "standardized_name": "IBRUTINIB",
+      "active_ingredient": "IBRUTINIB",
+      "matched_confidence": 0.88
+    }
+  },
+  "insulin for hyperkalemia": {
+    "timestamp": "2026-03-02T19:20:15.328971+00:00",
+    "result": {
+      "standardized_name": "INSULIN FOR HYPERKALEMIA",
+      "active_ingredient": "INSULIN FOR HYPERKALEMIA",
+      "matched_confidence": 0.35
+    }
+  },
+  "enalaprilat": {
+    "timestamp": "2026-03-03T06:02:40.812044+00:00",
+    "result": {
+      "standardized_name": "ENALAPRILAT",
+      "active_ingredient": "ENALAPRILAT",
+      "matched_confidence": 0.88
+    }
+  },
+  "artificial tears preserv free": {
+    "timestamp": "2026-03-03T06:02:54.899584+00:00",
+    "result": {
+      "standardized_name": "ARTIFICIAL TEARS PRESERV FREE",
+      "active_ingredient": "ARTIFICIAL TEARS PRESERV FREE",
+      "matched_confidence": 0.35
+    }
+  },
+  "ticagrelor": {
+    "timestamp": "2026-03-02T20:12:07.852637+00:00",
+    "result": {
+      "standardized_name": "TICAGRELOR",
+      "active_ingredient": "TICAGRELOR",
+      "matched_confidence": 0.88
+    }
+  },
+  "dopamine": {
+    "timestamp": "2026-03-02T18:33:24.428787+00:00",
+    "result": {
+      "standardized_name": "DOPAMINE HYDROCHLORIDE IN DEXTROSE",
+      "active_ingredient": "DOPAMINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "amoxicillin": {
+    "timestamp": "2026-03-02T20:12:17.327664+00:00",
+    "result": {
+      "standardized_name": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
+      "active_ingredient": "AMOXICILLIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "clarithromycin": {
+    "timestamp": "2026-03-02T20:12:20.834376+00:00",
+    "result": {
+      "standardized_name": "CLARITHROMYCIN",
+      "active_ingredient": "CLARITHROMYCIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "pseudoephedrine": {
+    "timestamp": "2026-02-23T16:27:42.968004+00:00",
+    "result": {
+      "standardized_name": "PSEUDOEPHEDRINE HYDROCHLORIDE",
+      "active_ingredient": "PSEUDOEPHEDRINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "dexamethasone ophthalmic susp 0 1": {
+    "timestamp": "2026-02-23T16:28:05.901867+00:00",
+    "result": {
+      "standardized_name": "DEXAMETHASONE OPHTHALMIC SUSP 0 1",
+      "active_ingredient": "DEXAMETHASONE OPHTHALMIC SUSP 0 1",
+      "matched_confidence": 0.35
+    }
+  },
+  "ciprofloxacin 0 3 ophth soln": {
+    "timestamp": "2026-02-23T16:28:12.656510+00:00",
+    "result": {
+      "standardized_name": "CIPROFLOXACIN 0 3 OPHTH SOLN",
+      "active_ingredient": "CIPROFLOXACIN 0 3 OPHTH SOLN",
+      "matched_confidence": 0.35
+    }
+  },
+  "calcitriol": {
+    "timestamp": "2026-03-02T19:19:40.851248+00:00",
+    "result": {
+      "standardized_name": "CALCITRIOL",
+      "active_ingredient": "CALCITRIOL",
+      "matched_confidence": 0.88
+    }
+  },
+  "hydrocerin": {
+    "timestamp": "2026-03-02T19:20:02.939870+00:00",
+    "result": {
+      "standardized_name": "HYDROCERIN",
+      "active_ingredient": "HYDROCERIN",
+      "matched_confidence": 0.35
+    }
+  },
+  "glyburide": {
+    "timestamp": "2026-02-23T17:26:44.625170+00:00",
+    "result": {
+      "standardized_name": "GLYBURIDE",
+      "active_ingredient": "GLYBURIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "atenolol": {
+    "timestamp": "2026-02-23T17:26:50.178438+00:00",
+    "result": {
+      "standardized_name": "ATENOLOL",
+      "active_ingredient": "ATENOLOL",
+      "matched_confidence": 0.88
+    }
+  },
+  "pneumococcal vac polyvalent": {
+    "timestamp": "2026-02-23T17:26:55.469773+00:00",
+    "result": {
+      "standardized_name": "PNEUMOCOCCAL VAC POLYVALENT",
+      "active_ingredient": "PNEUMOCOCCAL VAC POLYVALENT",
+      "matched_confidence": 0.35
+    }
+  },
+  "miconazole 2 cream": {
+    "timestamp": "2026-02-23T17:27:17.042642+00:00",
+    "result": {
+      "standardized_name": "MICONAZOLE 2 CREAM",
+      "active_ingredient": "MICONAZOLE 2 CREAM",
+      "matched_confidence": 0.35
+    }
+  },
+  "potassium chl 20 meq ns": {
+    "timestamp": "2026-02-23T17:27:31.867686+00:00",
+    "result": {
+      "standardized_name": "POTASSIUM CHL 20 MEQ NS",
+      "active_ingredient": "POTASSIUM CHL 20 MEQ NS",
+      "matched_confidence": 0.35
+    }
+  },
+  "triamcinolone acetonide 0 1 cream": {
+    "timestamp": "2026-02-23T17:27:42.928434+00:00",
+    "result": {
+      "standardized_name": "TRIAMCINOLONE ACETONIDE 0 1 CREAM",
+      "active_ingredient": "TRIAMCINOLONE ACETONIDE 0 1 CREAM",
+      "matched_confidence": 0.35
+    }
+  },
+  "nimodipine": {
+    "timestamp": "2026-03-02T18:42:18.857509+00:00",
+    "result": {
+      "standardized_name": "NIMODIPINE",
+      "active_ingredient": "NIMODIPINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "clobetasol propionate 0 05 ointment": {
+    "timestamp": "2026-02-23T18:29:45.056781+00:00",
+    "result": {
+      "standardized_name": "CLOBETASOL PROPIONATE 0 05 OINTMENT",
+      "active_ingredient": "CLOBETASOL PROPIONATE 0 05 OINTMENT",
+      "matched_confidence": 0.35
+    }
+  },
+  "ziprasidone mesylate": {
+    "timestamp": "2026-02-23T18:29:55.787490+00:00",
+    "result": {
+      "standardized_name": "ZIPRASIDONE MESYLATE",
+      "active_ingredient": "ZIPRASIDONE MESYLATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "januvia": {
+    "timestamp": "2026-02-24T07:55:00.975444+00:00",
+    "result": {
+      "standardized_name": "JANUVIA",
+      "active_ingredient": "JANUVIA",
+      "matched_confidence": 0.35
+    }
+  },
+  "ramipril": {
+    "timestamp": "2026-02-24T07:55:06.684231+00:00",
+    "result": {
+      "standardized_name": "RAMIPRIL",
+      "active_ingredient": "RAMIPRIL",
+      "matched_confidence": 0.88
+    }
+  },
+  "aminocaproic acid": {
+    "timestamp": "2026-02-24T08:30:20.826212+00:00",
+    "result": {
+      "standardized_name": "AMINOCAPROIC ACID",
+      "active_ingredient": "AMINOCAPROIC ACID",
+      "matched_confidence": 0.88
+    }
+  },
+  "finasteride": {
+    "timestamp": "2026-02-24T08:31:03.487574+00:00",
+    "result": {
+      "standardized_name": "FINASTERIDE",
+      "active_ingredient": "FINASTERIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "torsemide": {
+    "timestamp": "2026-03-02T18:34:11.689608+00:00",
+    "result": {
+      "standardized_name": "TORSEMIDE",
+      "active_ingredient": "TORSEMIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "salmeterol xinafoate diskus": {
+    "timestamp": "2026-02-24T08:31:58.450803+00:00",
+    "result": {
+      "standardized_name": "SALMETEROL XINAFOATE DISKUS",
+      "active_ingredient": "SALMETEROL XINAFOATE DISKUS",
+      "matched_confidence": 0.35
+    }
+  },
+  "dobutamine": {
+    "timestamp": "2026-03-02T18:33:03.463057+00:00",
+    "result": {
+      "standardized_name": "DOBUTAMINE IN DEXTROSE",
+      "active_ingredient": "DOBUTAMINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "isosorbide dinitrate er": {
+    "timestamp": "2026-03-02T18:34:50.034046+00:00",
+    "result": {
+      "standardized_name": "ISOSORBIDE DINITRATE ER",
+      "active_ingredient": "ISOSORBIDE DINITRATE ER",
+      "matched_confidence": 0.35
+    }
+  },
+  "fish oil": {
+    "timestamp": "2026-03-02T18:35:07.297099+00:00",
+    "result": {
+      "standardized_name": "FISH OIL",
+      "active_ingredient": "FISH OIL",
+      "matched_confidence": 0.88
+    }
+  },
+  "ramelteon": {
+    "timestamp": "2026-03-02T19:20:26.693715+00:00",
+    "result": {
+      "standardized_name": "RAMELTEON",
+      "active_ingredient": "RAMELTEON",
+      "matched_confidence": 0.88
+    }
+  },
+  "hepatitis b vaccine": {
+    "timestamp": "2026-03-02T19:20:52.051977+00:00",
+    "result": {
+      "standardized_name": "HEPATITIS B VACCINE",
+      "active_ingredient": "HEPATITIS B VACCINE",
+      "matched_confidence": 0.35
+    }
+  },
+  "calcium acetate": {
+    "timestamp": "2026-03-02T19:29:21.295163+00:00",
+    "result": {
+      "standardized_name": "CALCIUM ACETATE",
+      "active_ingredient": "CALCIUM ACETATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "lamotrigine": {
+    "timestamp": "2026-03-02T19:32:56.151776+00:00",
+    "result": {
+      "standardized_name": "LAMOTRIGINE",
+      "active_ingredient": "LAMOTRIGINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "carbamazepine": {
+    "timestamp": "2026-03-02T19:33:02.648647+00:00",
+    "result": {
+      "standardized_name": "CARBAMAZEPINE",
+      "active_ingredient": "CARBAMAZEPINE",
+      "matched_confidence": 0.88
+    }
+  },
+  "guaifenesin": {
+    "timestamp": "2026-03-02T19:33:06.101724+00:00",
+    "result": {
+      "standardized_name": "DEXTROMETHORPHAN HBR, GUAIFENESIN",
+      "active_ingredient": "DEXTROMETHORPHAN HYDROBROMIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "albuterol ipratropium": {
+    "timestamp": "2026-03-02T19:33:22.638701+00:00",
+    "result": {
+      "standardized_name": "ALBUTEROL IPRATROPIUM",
+      "active_ingredient": "ALBUTEROL IPRATROPIUM",
+      "matched_confidence": 0.35
+    }
+  },
+  "sodium chloride": {
+    "timestamp": "2026-03-02T20:04:15.198328+00:00",
+    "result": {
+      "standardized_name": "SODIUM CHLORIDE",
+      "active_ingredient": "SODIUM CHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "d10w": {
+    "timestamp": "2026-03-02T20:04:48.290194+00:00",
+    "result": {
+      "standardized_name": "D10W",
+      "active_ingredient": "D10W",
+      "matched_confidence": 0.35
+    }
+  },
+  "prochlorperazine": {
+    "timestamp": "2026-03-02T20:05:09.786173+00:00",
+    "result": {
+      "standardized_name": "PROCHLORPERAZINE MALEATE",
+      "active_ingredient": "PROCHLORPERAZINE MALEATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "lr": {
+    "timestamp": "2026-03-03T03:55:39.755958+00:00",
+    "result": {
+      "standardized_name": "LR",
+      "active_ingredient": "LR",
+      "matched_confidence": 0.35
+    }
+  },
+  "multivitamins sodium fluoride 0": {
+    "timestamp": "2026-03-03T05:02:52.692012+00:00",
+    "result": {
+      "standardized_name": "MULTIVITAMINS SODIUM FLUORIDE 0",
+      "active_ingredient": "MULTIVITAMINS SODIUM FLUORIDE 0",
+      "matched_confidence": 0.35
+    }
+  },
+  "bupropion hydrochloride": {
+    "timestamp": "2026-03-03T05:08:02.017611+00:00",
+    "result": {
+      "standardized_name": "BUPROPION HYDROCHLORIDE",
+      "active_ingredient": "BUPROPION HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "diphenhydramine hcl": {
+    "timestamp": "2026-03-03T05:08:12.634048+00:00",
+    "result": {
+      "standardized_name": "DIPHENHYDRAMINE HCL",
+      "active_ingredient": "DIPHENHYDRAMINE HCL",
+      "matched_confidence": 0.88
+    }
+  },
+  "apixaban": {
+    "timestamp": "2026-03-03T05:09:21.098927+00:00",
+    "result": {
+      "standardized_name": "APIXABAN",
+      "active_ingredient": "APIXABAN",
+      "matched_confidence": 0.95
+    }
+  },
+  "benzonatate": {
+    "timestamp": "2026-03-03T05:09:31.173872+00:00",
+    "result": {
+      "standardized_name": "BENZONATATE",
+      "active_ingredient": "BENZONATATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "azithromycin": {
+    "timestamp": "2026-03-03T05:09:35.958448+00:00",
+    "result": {
+      "standardized_name": "AZITHROMYCIN",
+      "active_ingredient": "AZITHROMYCIN DIHYDRATE",
+      "matched_confidence": 0.88
+    }
+  },
+  "cefpodoxime proxetil": {
+    "timestamp": "2026-03-03T05:09:40.510850+00:00",
+    "result": {
+      "standardized_name": "CEFPODOXIME PROXETIL",
+      "active_ingredient": "CEFPODOXIME PROXETIL",
+      "matched_confidence": 0.88
+    }
+  },
+  "fluticasone salmeterol diskus": {
+    "timestamp": "2026-03-03T05:09:44.956565+00:00",
+    "result": {
+      "standardized_name": "FLUTICASONE SALMETEROL DISKUS",
+      "active_ingredient": "FLUTICASONE SALMETEROL DISKUS",
+      "matched_confidence": 0.35
+    }
+  },
+  "amoxicillin and clavulanate potassium": {
+    "timestamp": "2026-03-03T05:37:53.968490+00:00",
+    "result": {
+      "standardized_name": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
+      "active_ingredient": "AMOXICILLIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "dopamine hydrochloride in dextrose": {
+    "timestamp": "2026-03-03T05:37:58.512214+00:00",
+    "result": {
+      "standardized_name": "DOPAMINE HYDROCHLORIDE IN DEXTROSE",
+      "active_ingredient": "DOPAMINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  }
+}

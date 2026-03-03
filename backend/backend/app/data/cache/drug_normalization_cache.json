@@ -1,0 +1,130 @@
+{
+  "tylenol": {
+    "timestamp": "2026-02-19T14:21:56.424723",
+    "result": {
+      "standardized_name": "ACETAMINOPHEN",
+      "active_ingredient": "ACETAMINOPHEN",
+      "matched_confidence": 0.98
+    }
+  },
+  "acetaminophen": {
+    "timestamp": "2026-02-19T14:21:56.427381",
+    "result": {
+      "standardized_name": "ACETAMINOPHEN",
+      "active_ingredient": "ACETAMINOPHEN",
+      "matched_confidence": 0.95
+    }
+  },
+  "unknown-xyz-drug": {
+    "timestamp": "2026-02-19T14:21:56.429688",
+    "result": {
+      "standardized_name": "UNKNOWN-XYZ-DRUG",
+      "active_ingredient": "UNKNOWN-XYZ-DRUG",
+      "matched_confidence": 0.35
+    }
+  },
+  "unknown xyz drug": {
+    "timestamp": "2026-02-19T14:22:23.307859+00:00",
+    "result": {
+      "standardized_name": "UNKNOWN XYZ DRUG",
+      "active_ingredient": "UNKNOWN XYZ DRUG",
+      "matched_confidence": 0.35
+    }
+  },
+  "lisinopril": {
+    "timestamp": "2026-02-19T14:33:48.931877+00:00",
+    "result": {
+      "standardized_name": "LISINOPRIL",
+      "active_ingredient": "LISINOPRIL",
+      "matched_confidence": 0.95
+    }
+  },
+  "metformin": {
+    "timestamp": "2026-02-19T14:33:48.932346+00:00",
+    "result": {
+      "standardized_name": "METFORMIN",
+      "active_ingredient": "METFORMIN",
+      "matched_confidence": 0.95
+    }
+  },
+  "vitamin d": {
+    "timestamp": "2026-02-19T14:33:54.668356+00:00",
+    "result": {
+      "standardized_name": "ASCORBIC ACID, SODIUM FLUORIDE, VITAMIN A AND VITAMIN D",
+      "active_ingredient": "ASCORBIC ACID",
+      "matched_confidence": 0.88
+    }
+  },
+  "aspirin": {
+    "timestamp": "2026-02-21T14:07:06.331690+00:00",
+    "result": {
+      "standardized_name": "ASPIRIN",
+      "active_ingredient": "ASPIRIN",
+      "matched_confidence": 0.88
+    }
+  },
+  "cetirizine": {
+    "timestamp": "2026-02-19T14:34:00.924299+00:00",
+    "result": {
+      "standardized_name": "CETIRIZINE HYDROCHLORIDE",
+      "active_ingredient": "CETIRIZINE HYDROCHLORIDE",
+      "matched_confidence": 0.88
+    }
+  },
+  "atorvastatin": {
+    "timestamp": "2026-02-19T14:34:01.049798+00:00",
+    "result": {
+      "standardized_name": "ATORVASTATIN",
+      "active_ingredient": "ATORVASTATIN",
+      "matched_confidence": 0.95
+    }
+  },
+  "heparin": {
+    "timestamp": "2026-02-21T14:06:55.462842+00:00",
+    "result": {
+      "standardized_name": "HEPARIN SODIUM",
+      "active_ingredient": "HEPARIN SODIUM",
+      "matched_confidence": 0.88
+    }
+  },
+  "ibuprofen": {
+    "timestamp": "2026-02-21T14:06:55.468874+00:00",
+    "result": {
+      "standardized_name": "IBUPROFEN",
+      "active_ingredient": "IBUPROFEN",
+      "matched_confidence": 0.95
+    }
+  },
+  "warfarin": {
+    "timestamp": "2026-02-21T14:06:55.465371+00:00",
+    "result": {
+      "standardized_name": "WARFARIN",
+      "active_ingredient": "WARFARIN",
+      "matched_confidence": 0.95
+    }
+  },
+  "insulin": {
+    "timestamp": "2026-02-21T14:06:59.354277+00:00",
+    "result": {
+      "standardized_name": "INSULIN LISPRO",
+      "active_ingredient": "INSULIN LISPRO",
+      "matched_confidence": 0.88
+    }
+  },
+  "insulin human regular": {
+    "timestamp": "2026-02-21T14:07:02.777370+00:00",
+    "result": {
+      "standardized_name": "INSULIN HUMAN REGULAR",
+      "active_ingredient": "INSULIN HUMAN REGULAR",
+      "matched_confidence": 0.35
+    }
+  },
+  "aspirin ec": {
+    "timestamp": "2026-02-21T14:07:09.721867+00:00",
+    "result": {
+      "standardized_name": "ASPIRIN EC",
+      "active_ingredient": "ASPIRIN EC",
+      "matched_confidence": 0.35
+    }
+  }
+}

@@ -1,0 +1,2191 @@
+{
+  "428": {
+    "payload": {
+      "icd_code": "428",
+      "matching_prefix": "428",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:05:28.878170+00:00"
+  },
+  "I50": {
+    "payload": {
+      "icd_code": "I50",
+      "matching_prefix": "I50",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:05:28.882601+00:00"
+  },
+  "496": {
+    "payload": {
+      "icd_code": "496",
+      "matching_prefix": "496",
+      "condition_name": "COPD",
+      "charlson_weight": 1,
+      "risk_category": "respiratory",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:05:28.886873+00:00"
+  },
+  "J44": {
+    "payload": {
+      "icd_code": "J44",
+      "matching_prefix": "J44",
+      "condition_name": "COPD",
+      "charlson_weight": 1,
+      "risk_category": "respiratory",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:05:28.887442+00:00"
+  },
+  "250": {
+    "payload": {
+      "icd_code": "250",
+      "matching_prefix": "250",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:05:28.890143+00:00"
+  },
+  "E10": {
+    "payload": {
+      "icd_code": "E10",
+      "matching_prefix": "E10",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:05:28.891032+00:00"
+  },
+  "E11": {
+    "payload": {
+      "icd_code": "E11",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:05:28.891701+00:00"
+  },
+  "E12": {
+    "payload": {
+      "icd_code": "E12",
+      "matching_prefix": "E12",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:05:28.892188+00:00"
+  },
+  "E13": {
+    "payload": {
+      "icd_code": "E13",
+      "matching_prefix": "E13",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:05:28.893003+00:00"
+  },
+  "E14": {
+    "payload": {
+      "icd_code": "E14",
+      "matching_prefix": "E14",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:05:28.893701+00:00"
+  },
+  "250.4": {
+    "payload": {
+      "icd_code": "250.4",
+      "matching_prefix": "250.4",
+      "condition_name": "Diabetes with Complications",
+      "charlson_weight": 2,
+      "risk_category": "endocrine",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:05:28.896585+00:00"
+  },
+  "174": {
+    "payload": {
+      "icd_code": "174",
+      "matching_prefix": "174",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:05:28.898908+00:00"
+  },
+  "196": {
+    "payload": {
+      "icd_code": "196",
+      "matching_prefix": "196",
+      "condition_name": "Metastatic Cancer",
+      "charlson_weight": 3,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:05:28.901187+00:00"
+  },
+  "042": {
+    "payload": {
+      "icd_code": "042",
+      "matching_prefix": "042",
+      "condition_name": "HIV/AIDS",
+      "charlson_weight": 4,
+      "risk_category": "infectious",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:05:28.906799+00:00"
+  },
+  "5712": {
+    "payload": {
+      "icd_code": "5712",
+      "matching_prefix": "571",
+      "condition_name": "Liver Disease",
+      "charlson_weight": 1,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:27:06.290390+00:00"
+  },
+  "5711": {
+    "payload": {
+      "icd_code": "5711",
+      "matching_prefix": "571",
+      "condition_name": "Liver Disease",
+      "charlson_weight": 1,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:27:06.292736+00:00"
+  },
+  "41071": {
+    "payload": {
+      "icd_code": "41071",
+      "matching_prefix": "410",
+      "condition_name": "Myocardial Infarction",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:27:06.294855+00:00"
+  },
+  "5722": {
+    "payload": {
+      "icd_code": "5722",
+      "matching_prefix": "572",
+      "condition_name": "Severe Liver Disease",
+      "charlson_weight": 3,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:27:06.299203+00:00"
+  },
+  "25002": {
+    "payload": {
+      "icd_code": "25002",
+      "matching_prefix": "250",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.028135+00:00"
+  },
+  "4829": {
+    "payload": {
+      "icd_code": "4829",
+      "matching_prefix": "482",
+      "condition_name": "Pneumonia",
+      "charlson_weight": 1,
+      "risk_category": "respiratory",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.029660+00:00"
+  },
+  "20300": {
+    "payload": {
+      "icd_code": "20300",
+      "matching_prefix": "203",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.031340+00:00"
+  },
+  "25050": {
+    "payload": {
+      "icd_code": "25050",
+      "matching_prefix": "250",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.032356+00:00"
+  },
+  "E119": {
+    "payload": {
+      "icd_code": "E119",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.033315+00:00"
+  },
+  "5855": {
+    "payload": {
+      "icd_code": "5855",
+      "matching_prefix": "585",
+      "condition_name": "Chronic Kidney Disease",
+      "charlson_weight": 2,
+      "risk_category": "renal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.034136+00:00"
+  },
+  "I671": {
+    "payload": {
+      "icd_code": "I671",
+      "matching_prefix": "I6",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.035040+00:00"
+  },
+  "25000": {
+    "payload": {
+      "icd_code": "25000",
+      "matching_prefix": "250",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.036184+00:00"
+  },
+  "43820": {
+    "payload": {
+      "icd_code": "43820",
+      "matching_prefix": "438",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.037031+00:00"
+  },
+  "5859": {
+    "payload": {
+      "icd_code": "5859",
+      "matching_prefix": "585",
+      "condition_name": "Chronic Kidney Disease",
+      "charlson_weight": 2,
+      "risk_category": "renal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.037837+00:00"
+  },
+  "I4891": {
+    "payload": {
+      "icd_code": "I4891",
+      "matching_prefix": "I48",
+      "condition_name": "Atrial Fibrillation",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.038710+00:00"
+  },
+  "I5022": {
+    "payload": {
+      "icd_code": "I5022",
+      "matching_prefix": "I50",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.039497+00:00"
+  },
+  "25012": {
+    "payload": {
+      "icd_code": "25012",
+      "matching_prefix": "250",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.040391+00:00"
+  },
+  "44102": {
+    "payload": {
+      "icd_code": "44102",
+      "matching_prefix": "441",
+      "condition_name": "Peripheral Vascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.041836+00:00"
+  },
+  "1962": {
+    "payload": {
+      "icd_code": "1962",
+      "matching_prefix": "196",
+      "condition_name": "Metastatic Cancer",
+      "charlson_weight": 3,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.043082+00:00"
+  },
+  "53140": {
+    "payload": {
+      "icd_code": "53140",
+      "matching_prefix": "531",
+      "condition_name": "Peptic Ulcer Disease",
+      "charlson_weight": 1,
+      "risk_category": "gastrointestinal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.044349+00:00"
+  },
+  "53240": {
+    "payload": {
+      "icd_code": "53240",
+      "matching_prefix": "532",
+      "condition_name": "Peptic Ulcer Disease",
+      "charlson_weight": 1,
+      "risk_category": "gastrointestinal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.045472+00:00"
+  },
+  "I214": {
+    "payload": {
+      "icd_code": "I214",
+      "matching_prefix": "I21",
+      "condition_name": "Myocardial Infarction",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.046346+00:00"
+  },
+  "1505": {
+    "payload": {
+      "icd_code": "1505",
+      "matching_prefix": "150",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.047621+00:00"
+  },
+  "431": {
+    "payload": {
+      "icd_code": "431",
+      "matching_prefix": "431",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.049794+00:00"
+  },
+  "1622": {
+    "payload": {
+      "icd_code": "1622",
+      "matching_prefix": "162",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.051738+00:00"
+  },
+  "I6032": {
+    "payload": {
+      "icd_code": "I6032",
+      "matching_prefix": "I6",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.052940+00:00"
+  },
+  "I4892": {
+    "payload": {
+      "icd_code": "I4892",
+      "matching_prefix": "I48",
+      "condition_name": "Atrial Fibrillation",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.053907+00:00"
+  },
+  "K7201": {
+    "payload": {
+      "icd_code": "K7201",
+      "matching_prefix": "K72",
+      "condition_name": "Severe Liver Disease",
+      "charlson_weight": 3,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.054882+00:00"
+  },
+  "N183": {
+    "payload": {
+      "icd_code": "N183",
+      "matching_prefix": "N18",
+      "condition_name": "Chronic Kidney Disease",
+      "charlson_weight": 2,
+      "risk_category": "renal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.055883+00:00"
+  },
+  "K7469": {
+    "payload": {
+      "icd_code": "K7469",
+      "matching_prefix": "K74",
+      "condition_name": "Liver Disease",
+      "charlson_weight": 1,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.056839+00:00"
+  },
+  "1560": {
+    "payload": {
+      "icd_code": "1560",
+      "matching_prefix": "156",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.057878+00:00"
+  },
+  "1978": {
+    "payload": {
+      "icd_code": "1978",
+      "matching_prefix": "197",
+      "condition_name": "Metastatic Cancer",
+      "charlson_weight": 3,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.059312+00:00"
+  },
+  "4280": {
+    "payload": {
+      "icd_code": "4280",
+      "matching_prefix": "428",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.060598+00:00"
+  },
+  "486": {
+    "payload": {
+      "icd_code": "486",
+      "matching_prefix": "486",
+      "condition_name": "Pneumonia",
+      "charlson_weight": 1,
+      "risk_category": "respiratory",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.061752+00:00"
+  },
+  "I5031": {
+    "payload": {
+      "icd_code": "I5031",
+      "matching_prefix": "I50",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.062845+00:00"
+  },
+  "42842": {
+    "payload": {
+      "icd_code": "42842",
+      "matching_prefix": "428",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.063906+00:00"
+  },
+  "53290": {
+    "payload": {
+      "icd_code": "53290",
+      "matching_prefix": "532",
+      "condition_name": "Peptic Ulcer Disease",
+      "charlson_weight": 1,
+      "risk_category": "gastrointestinal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.064942+00:00"
+  },
+  "5856": {
+    "payload": {
+      "icd_code": "5856",
+      "matching_prefix": "585",
+      "condition_name": "Chronic Kidney Disease",
+      "charlson_weight": 2,
+      "risk_category": "renal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.066047+00:00"
+  },
+  "J449": {
+    "payload": {
+      "icd_code": "J449",
+      "matching_prefix": "J44",
+      "condition_name": "COPD",
+      "charlson_weight": 1,
+      "risk_category": "respiratory",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.067135+00:00"
+  },
+  "I480": {
+    "payload": {
+      "icd_code": "I480",
+      "matching_prefix": "I48",
+      "condition_name": "Atrial Fibrillation",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.068244+00:00"
+  },
+  "I509": {
+    "payload": {
+      "icd_code": "I509",
+      "matching_prefix": "I50",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.069559+00:00"
+  },
+  "E1165": {
+    "payload": {
+      "icd_code": "E1165",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.070798+00:00"
+  },
+  "E1010": {
+    "payload": {
+      "icd_code": "E1010",
+      "matching_prefix": "E10",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.071958+00:00"
+  },
+  "4373": {
+    "payload": {
+      "icd_code": "4373",
+      "matching_prefix": "437",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.073119+00:00"
+  },
+  "48242": {
+    "payload": {
+      "icd_code": "48242",
+      "matching_prefix": "482",
+      "condition_name": "Pneumonia",
+      "charlson_weight": 1,
+      "risk_category": "respiratory",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.074293+00:00"
+  },
+  "430": {
+    "payload": {
+      "icd_code": "430",
+      "matching_prefix": "430",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.075933+00:00"
+  },
+  "1987": {
+    "payload": {
+      "icd_code": "1987",
+      "matching_prefix": "198",
+      "condition_name": "Metastatic Cancer",
+      "charlson_weight": 3,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.077360+00:00"
+  },
+  "1968": {
+    "payload": {
+      "icd_code": "1968",
+      "matching_prefix": "196",
+      "condition_name": "Metastatic Cancer",
+      "charlson_weight": 3,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.078751+00:00"
+  },
+  "1970": {
+    "payload": {
+      "icd_code": "1970",
+      "matching_prefix": "197",
+      "condition_name": "Metastatic Cancer",
+      "charlson_weight": 3,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.080253+00:00"
+  },
+  "1983": {
+    "payload": {
+      "icd_code": "1983",
+      "matching_prefix": "198",
+      "condition_name": "Metastatic Cancer",
+      "charlson_weight": 3,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.081549+00:00"
+  },
+  "1991": {
+    "payload": {
+      "icd_code": "1991",
+      "matching_prefix": "199",
+      "condition_name": "Metastatic Cancer",
+      "charlson_weight": 3,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.083090+00:00"
+  },
+  "4370": {
+    "payload": {
+      "icd_code": "4370",
+      "matching_prefix": "437",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.088851+00:00"
+  },
+  "1625": {
+    "payload": {
+      "icd_code": "1625",
+      "matching_prefix": "162",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.092092+00:00"
+  },
+  "42823": {
+    "payload": {
+      "icd_code": "42823",
+      "matching_prefix": "428",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.094103+00:00"
+  },
+  "I5023": {
+    "payload": {
+      "icd_code": "I5023",
+      "matching_prefix": "I50",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.096011+00:00"
+  },
+  "N186": {
+    "payload": {
+      "icd_code": "N186",
+      "matching_prefix": "N18",
+      "condition_name": "Chronic Kidney Disease",
+      "charlson_weight": 2,
+      "risk_category": "renal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.097374+00:00"
+  },
+  "J189": {
+    "payload": {
+      "icd_code": "J189",
+      "matching_prefix": "J18",
+      "condition_name": "Pneumonia",
+      "charlson_weight": 1,
+      "risk_category": "respiratory",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.099008+00:00"
+  },
+  "K7031": {
+    "payload": {
+      "icd_code": "K7031",
+      "matching_prefix": "K70",
+      "condition_name": "Liver Disease",
+      "charlson_weight": 1,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.100824+00:00"
+  },
+  "K7290": {
+    "payload": {
+      "icd_code": "K7290",
+      "matching_prefix": "K72",
+      "condition_name": "Severe Liver Disease",
+      "charlson_weight": 3,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.102333+00:00"
+  },
+  "5723": {
+    "payload": {
+      "icd_code": "5723",
+      "matching_prefix": "572",
+      "condition_name": "Severe Liver Disease",
+      "charlson_weight": 3,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.104081+00:00"
+  },
+  "K265": {
+    "payload": {
+      "icd_code": "K265",
+      "matching_prefix": "K26",
+      "condition_name": "Peptic Ulcer Disease",
+      "charlson_weight": 1,
+      "risk_category": "gastrointestinal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.105401+00:00"
+  },
+  "K255": {
+    "payload": {
+      "icd_code": "K255",
+      "matching_prefix": "K25",
+      "condition_name": "Peptic Ulcer Disease",
+      "charlson_weight": 1,
+      "risk_category": "gastrointestinal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.107616+00:00"
+  },
+  "5720": {
+    "payload": {
+      "icd_code": "5720",
+      "matching_prefix": "572",
+      "condition_name": "Severe Liver Disease",
+      "charlson_weight": 3,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.109781+00:00"
+  },
+  "570": {
+    "payload": {
+      "icd_code": "570",
+      "matching_prefix": "570",
+      "condition_name": "Liver Disease",
+      "charlson_weight": 1,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.111604+00:00"
+  },
+  "48241": {
+    "payload": {
+      "icd_code": "48241",
+      "matching_prefix": "482",
+      "condition_name": "Pneumonia",
+      "charlson_weight": 1,
+      "risk_category": "respiratory",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.113348+00:00"
+  },
+  "5718": {
+    "payload": {
+      "icd_code": "5718",
+      "matching_prefix": "571",
+      "condition_name": "Liver Disease",
+      "charlson_weight": 1,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.115444+00:00"
+  },
+  "E1169": {
+    "payload": {
+      "icd_code": "E1169",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.117204+00:00"
+  },
+  "E1151": {
+    "payload": {
+      "icd_code": "E1151",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.118877+00:00"
+  },
+  "25082": {
+    "payload": {
+      "icd_code": "25082",
+      "matching_prefix": "250",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.120433+00:00"
+  },
+  "E1140": {
+    "payload": {
+      "icd_code": "E1140",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.122085+00:00"
+  },
+  "25080": {
+    "payload": {
+      "icd_code": "25080",
+      "matching_prefix": "250",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.123865+00:00"
+  },
+  "25062": {
+    "payload": {
+      "icd_code": "25062",
+      "matching_prefix": "250",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.125647+00:00"
+  },
+  "E1121": {
+    "payload": {
+      "icd_code": "E1121",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.127307+00:00"
+  },
+  "E11621": {
+    "payload": {
+      "icd_code": "E11621",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.128955+00:00"
+  },
+  "1551": {
+    "payload": {
+      "icd_code": "1551",
+      "matching_prefix": "155",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.130638+00:00"
+  },
+  "44329": {
+    "payload": {
+      "icd_code": "44329",
+      "matching_prefix": "443",
+      "condition_name": "Peripheral Vascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.132413+00:00"
+  },
+  "1985": {
+    "payload": {
+      "icd_code": "1985",
+      "matching_prefix": "198",
+      "condition_name": "Metastatic Cancer",
+      "charlson_weight": 3,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.134294+00:00"
+  },
+  "C9110": {
+    "payload": {
+      "icd_code": "C9110",
+      "matching_prefix": "C9",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.136368+00:00"
+  },
+  "C6292": {
+    "payload": {
+      "icd_code": "C6292",
+      "matching_prefix": "C6",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.138584+00:00"
+  },
+  "E1136": {
+    "payload": {
+      "icd_code": "E1136",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.140392+00:00"
+  },
+  "I5032": {
+    "payload": {
+      "icd_code": "I5032",
+      "matching_prefix": "I50",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.142109+00:00"
+  },
+  "C9111": {
+    "payload": {
+      "icd_code": "C9111",
+      "matching_prefix": "C9",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.143876+00:00"
+  },
+  "E1142": {
+    "payload": {
+      "icd_code": "E1142",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.145802+00:00"
+  },
+  "F09": {
+    "payload": {
+      "icd_code": "F09",
+      "matching_prefix": "F0",
+      "condition_name": "Dementia",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.147845+00:00"
+  },
+  "I69344": {
+    "payload": {
+      "icd_code": "I69344",
+      "matching_prefix": "I6",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.150443+00:00"
+  },
+  "E11649": {
+    "payload": {
+      "icd_code": "E11649",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.152552+00:00"
+  },
+  "C6290": {
+    "payload": {
+      "icd_code": "C6290",
+      "matching_prefix": "C6",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.154809+00:00"
+  },
+  "F05": {
+    "payload": {
+      "icd_code": "F05",
+      "matching_prefix": "F0",
+      "condition_name": "Dementia",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.156924+00:00"
+  },
+  "I69354": {
+    "payload": {
+      "icd_code": "I69354",
+      "matching_prefix": "I6",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.159209+00:00"
+  },
+  "K289": {
+    "payload": {
+      "icd_code": "K289",
+      "matching_prefix": "K28",
+      "condition_name": "Peptic Ulcer Disease",
+      "charlson_weight": 1,
+      "risk_category": "gastrointestinal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.161098+00:00"
+  },
+  "K7010": {
+    "payload": {
+      "icd_code": "K7010",
+      "matching_prefix": "K70",
+      "condition_name": "Liver Disease",
+      "charlson_weight": 1,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.163116+00:00"
+  },
+  "N189": {
+    "payload": {
+      "icd_code": "N189",
+      "matching_prefix": "N18",
+      "condition_name": "Chronic Kidney Disease",
+      "charlson_weight": 2,
+      "risk_category": "renal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.164947+00:00"
+  },
+  "K7460": {
+    "payload": {
+      "icd_code": "K7460",
+      "matching_prefix": "K74",
+      "condition_name": "Liver Disease",
+      "charlson_weight": 1,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.166879+00:00"
+  },
+  "K7030": {
+    "payload": {
+      "icd_code": "K7030",
+      "matching_prefix": "K70",
+      "condition_name": "Liver Disease",
+      "charlson_weight": 1,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.168880+00:00"
+  },
+  "I5021": {
+    "payload": {
+      "icd_code": "I5021",
+      "matching_prefix": "I50",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.171031+00:00"
+  },
+  "K7040": {
+    "payload": {
+      "icd_code": "K7040",
+      "matching_prefix": "K70",
+      "condition_name": "Liver Disease",
+      "charlson_weight": 1,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.173008+00:00"
+  },
+  "K284": {
+    "payload": {
+      "icd_code": "K284",
+      "matching_prefix": "K28",
+      "condition_name": "Peptic Ulcer Disease",
+      "charlson_weight": 1,
+      "risk_category": "gastrointestinal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.175157+00:00"
+  },
+  "N184": {
+    "payload": {
+      "icd_code": "N184",
+      "matching_prefix": "N18",
+      "condition_name": "Chronic Kidney Disease",
+      "charlson_weight": 2,
+      "risk_category": "renal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.177245+00:00"
+  },
+  "K7011": {
+    "payload": {
+      "icd_code": "K7011",
+      "matching_prefix": "K70",
+      "condition_name": "Liver Disease",
+      "charlson_weight": 1,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.179253+00:00"
+  },
+  "C029": {
+    "payload": {
+      "icd_code": "C029",
+      "matching_prefix": "C0",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.181409+00:00"
+  },
+  "1419": {
+    "payload": {
+      "icd_code": "1419",
+      "matching_prefix": "141",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.183498+00:00"
+  },
+  "5853": {
+    "payload": {
+      "icd_code": "5853",
+      "matching_prefix": "585",
+      "condition_name": "Chronic Kidney Disease",
+      "charlson_weight": 2,
+      "risk_category": "renal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.186010+00:00"
+  },
+  "25022": {
+    "payload": {
+      "icd_code": "25022",
+      "matching_prefix": "250",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.189288+00:00"
+  },
+  "C92Z0": {
+    "payload": {
+      "icd_code": "C92Z0",
+      "matching_prefix": "C9",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.192140+00:00"
+  },
+  "J159": {
+    "payload": {
+      "icd_code": "J159",
+      "matching_prefix": "J15",
+      "condition_name": "Pneumonia",
+      "charlson_weight": 1,
+      "risk_category": "respiratory",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.195110+00:00"
+  },
+  "4846": {
+    "payload": {
+      "icd_code": "4846",
+      "matching_prefix": "484",
+      "condition_name": "Pneumonia",
+      "charlson_weight": 1,
+      "risk_category": "respiratory",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.198774+00:00"
+  },
+  "20500": {
+    "payload": {
+      "icd_code": "20500",
+      "matching_prefix": "205",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.203230+00:00"
+  },
+  "1629": {
+    "payload": {
+      "icd_code": "1629",
+      "matching_prefix": "162",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.206154+00:00"
+  },
+  "C92Z2": {
+    "payload": {
+      "icd_code": "C92Z2",
+      "matching_prefix": "C9",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.209123+00:00"
+  },
+  "C9202": {
+    "payload": {
+      "icd_code": "C9202",
+      "matching_prefix": "C9",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.211333+00:00"
+  },
+  "20501": {
+    "payload": {
+      "icd_code": "20501",
+      "matching_prefix": "205",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.213576+00:00"
+  },
+  "1759": {
+    "payload": {
+      "icd_code": "1759",
+      "matching_prefix": "175",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.217358+00:00"
+  },
+  "42833": {
+    "payload": {
+      "icd_code": "42833",
+      "matching_prefix": "428",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.220136+00:00"
+  },
+  "K259": {
+    "payload": {
+      "icd_code": "K259",
+      "matching_prefix": "K25",
+      "condition_name": "Peptic Ulcer Disease",
+      "charlson_weight": 1,
+      "risk_category": "gastrointestinal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.222652+00:00"
+  },
+  "I6340": {
+    "payload": {
+      "icd_code": "I6340",
+      "matching_prefix": "I6",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.225166+00:00"
+  },
+  "I69392": {
+    "payload": {
+      "icd_code": "I69392",
+      "matching_prefix": "I6",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.228263+00:00"
+  },
+  "I69893": {
+    "payload": {
+      "icd_code": "I69893",
+      "matching_prefix": "I6",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.231201+00:00"
+  },
+  "43889": {
+    "payload": {
+      "icd_code": "43889",
+      "matching_prefix": "438",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.233990+00:00"
+  },
+  "C3490": {
+    "payload": {
+      "icd_code": "C3490",
+      "matching_prefix": "C3",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.236974+00:00"
+  },
+  "C3401": {
+    "payload": {
+      "icd_code": "C3401",
+      "matching_prefix": "C3",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.240444+00:00"
+  },
+  "C3402": {
+    "payload": {
+      "icd_code": "C3402",
+      "matching_prefix": "C3",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.242751+00:00"
+  },
+  "1977": {
+    "payload": {
+      "icd_code": "1977",
+      "matching_prefix": "197",
+      "condition_name": "Metastatic Cancer",
+      "charlson_weight": 3,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.245047+00:00"
+  },
+  "1571": {
+    "payload": {
+      "icd_code": "1571",
+      "matching_prefix": "157",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.247793+00:00"
+  },
+  "1541": {
+    "payload": {
+      "icd_code": "1541",
+      "matching_prefix": "154",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.251005+00:00"
+  },
+  "1543": {
+    "payload": {
+      "icd_code": "1543",
+      "matching_prefix": "154",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.253384+00:00"
+  },
+  "42832": {
+    "payload": {
+      "icd_code": "42832",
+      "matching_prefix": "428",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.255676+00:00"
+  },
+  "1548": {
+    "payload": {
+      "icd_code": "1548",
+      "matching_prefix": "154",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.258628+00:00"
+  },
+  "K7200": {
+    "payload": {
+      "icd_code": "K7200",
+      "matching_prefix": "K72",
+      "condition_name": "Severe Liver Disease",
+      "charlson_weight": 3,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.262120+00:00"
+  },
+  "1741": {
+    "payload": {
+      "icd_code": "1741",
+      "matching_prefix": "174",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.266110+00:00"
+  },
+  "I69322": {
+    "payload": {
+      "icd_code": "I69322",
+      "matching_prefix": "I6",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.269479+00:00"
+  },
+  "43491": {
+    "payload": {
+      "icd_code": "43491",
+      "matching_prefix": "434",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.274314+00:00"
+  },
+  "4380": {
+    "payload": {
+      "icd_code": "4380",
+      "matching_prefix": "438",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.279343+00:00"
+  },
+  "43811": {
+    "payload": {
+      "icd_code": "43811",
+      "matching_prefix": "438",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.283963+00:00"
+  },
+  "E11622": {
+    "payload": {
+      "icd_code": "E11622",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.286918+00:00"
+  },
+  "25040": {
+    "payload": {
+      "icd_code": "25040",
+      "matching_prefix": "250",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.289593+00:00"
+  },
+  "I6521": {
+    "payload": {
+      "icd_code": "I6521",
+      "matching_prefix": "I6",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.292813+00:00"
+  },
+  "20190": {
+    "payload": {
+      "icd_code": "20190",
+      "matching_prefix": "201",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.296826+00:00"
+  },
+  "B20": {
+    "payload": {
+      "icd_code": "B20",
+      "matching_prefix": "B2",
+      "condition_name": "HIV/AIDS",
+      "charlson_weight": 4,
+      "risk_category": "infectious",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.300771+00:00"
+  },
+  "7102": {
+    "payload": {
+      "icd_code": "7102",
+      "matching_prefix": "710",
+      "condition_name": "Rheumatologic Disease",
+      "charlson_weight": 1,
+      "risk_category": "rheumatologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.304278+00:00"
+  },
+  "M3500": {
+    "payload": {
+      "icd_code": "M3500",
+      "matching_prefix": "M35",
+      "condition_name": "Rheumatologic Disease",
+      "charlson_weight": 1,
+      "risk_category": "rheumatologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.308160+00:00"
+  },
+  "F0390": {
+    "payload": {
+      "icd_code": "F0390",
+      "matching_prefix": "F0",
+      "condition_name": "Dementia",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.311151+00:00"
+  },
+  "48249": {
+    "payload": {
+      "icd_code": "48249",
+      "matching_prefix": "482",
+      "condition_name": "Pneumonia",
+      "charlson_weight": 1,
+      "risk_category": "respiratory",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.314771+00:00"
+  },
+  "5829": {
+    "payload": {
+      "icd_code": "5829",
+      "matching_prefix": "582",
+      "condition_name": "Chronic Kidney Disease",
+      "charlson_weight": 2,
+      "risk_category": "renal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.318636+00:00"
+  },
+  "4439": {
+    "payload": {
+      "icd_code": "4439",
+      "matching_prefix": "443",
+      "condition_name": "Peripheral Vascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.339053+00:00"
+  },
+  "C9000": {
+    "payload": {
+      "icd_code": "C9000",
+      "matching_prefix": "C9",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.347372+00:00"
+  },
+  "58389": {
+    "payload": {
+      "icd_code": "58389",
+      "matching_prefix": "583",
+      "condition_name": "Chronic Kidney Disease",
+      "charlson_weight": 2,
+      "risk_category": "renal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.373592+00:00"
+  },
+  "42821": {
+    "payload": {
+      "icd_code": "42821",
+      "matching_prefix": "428",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.379576+00:00"
+  },
+  "1971": {
+    "payload": {
+      "icd_code": "1971",
+      "matching_prefix": "197",
+      "condition_name": "Metastatic Cancer",
+      "charlson_weight": 3,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.386903+00:00"
+  },
+  "53190": {
+    "payload": {
+      "icd_code": "53190",
+      "matching_prefix": "531",
+      "condition_name": "Peptic Ulcer Disease",
+      "charlson_weight": 1,
+      "risk_category": "gastrointestinal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.395490+00:00"
+  },
+  "42822": {
+    "payload": {
+      "icd_code": "42822",
+      "matching_prefix": "428",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.402762+00:00"
+  },
+  "C7B8": {
+    "payload": {
+      "icd_code": "C7B8",
+      "matching_prefix": "C7",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.411861+00:00"
+  },
+  "C7A8": {
+    "payload": {
+      "icd_code": "C7A8",
+      "matching_prefix": "C7",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.417733+00:00"
+  },
+  "E118": {
+    "payload": {
+      "icd_code": "E118",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.423530+00:00"
+  },
+  "5715": {
+    "payload": {
+      "icd_code": "5715",
+      "matching_prefix": "571",
+      "condition_name": "Liver Disease",
+      "charlson_weight": 1,
+      "risk_category": "hepatic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.432583+00:00"
+  },
+  "J15211": {
+    "payload": {
+      "icd_code": "J15211",
+      "matching_prefix": "J15",
+      "condition_name": "Pneumonia",
+      "charlson_weight": 1,
+      "risk_category": "respiratory",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.440123+00:00"
+  },
+  "20210": {
+    "payload": {
+      "icd_code": "20210",
+      "matching_prefix": "202",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.447772+00:00"
+  },
+  "1540": {
+    "payload": {
+      "icd_code": "1540",
+      "matching_prefix": "154",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.452218+00:00"
+  },
+  "4820": {
+    "payload": {
+      "icd_code": "4820",
+      "matching_prefix": "482",
+      "condition_name": "Pneumonia",
+      "charlson_weight": 1,
+      "risk_category": "respiratory",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.456056+00:00"
+  },
+  "1980": {
+    "payload": {
+      "icd_code": "1980",
+      "matching_prefix": "198",
+      "condition_name": "Metastatic Cancer",
+      "charlson_weight": 3,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.467260+00:00"
+  },
+  "E1122": {
+    "payload": {
+      "icd_code": "E1122",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.480958+00:00"
+  },
+  "I5033": {
+    "payload": {
+      "icd_code": "I5033",
+      "matching_prefix": "I50",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.489596+00:00"
+  },
+  "E1152": {
+    "payload": {
+      "icd_code": "E1152",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.504919+00:00"
+  },
+  "25060": {
+    "payload": {
+      "icd_code": "25060",
+      "matching_prefix": "250",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.511729+00:00"
+  },
+  "I69398": {
+    "payload": {
+      "icd_code": "I69398",
+      "matching_prefix": "I6",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.530104+00:00"
+  },
+  "C6212": {
+    "payload": {
+      "icd_code": "C6212",
+      "matching_prefix": "C6",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.533920+00:00"
+  },
+  "I481": {
+    "payload": {
+      "icd_code": "I481",
+      "matching_prefix": "I48",
+      "condition_name": "Atrial Fibrillation",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.554805+00:00"
+  },
+  "C73": {
+    "payload": {
+      "icd_code": "C73",
+      "matching_prefix": "C7",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.608865+00:00"
+  },
+  "4414": {
+    "payload": {
+      "icd_code": "4414",
+      "matching_prefix": "441",
+      "condition_name": "Peripheral Vascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.615166+00:00"
+  },
+  "I5042": {
+    "payload": {
+      "icd_code": "I5042",
+      "matching_prefix": "I50",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.623550+00:00"
+  },
+  "I482": {
+    "payload": {
+      "icd_code": "I482",
+      "matching_prefix": "I48",
+      "condition_name": "Atrial Fibrillation",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.627890+00:00"
+  },
+  "C946": {
+    "payload": {
+      "icd_code": "C946",
+      "matching_prefix": "C9",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.632010+00:00"
+  },
+  "C9590": {
+    "payload": {
+      "icd_code": "C9590",
+      "matching_prefix": "C9",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.635488+00:00"
+  },
+  "K264": {
+    "payload": {
+      "icd_code": "K264",
+      "matching_prefix": "K26",
+      "condition_name": "Peptic Ulcer Disease",
+      "charlson_weight": 1,
+      "risk_category": "gastrointestinal",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.638805+00:00"
+  },
+  "M351": {
+    "payload": {
+      "icd_code": "M351",
+      "matching_prefix": "M35",
+      "condition_name": "Rheumatologic Disease",
+      "charlson_weight": 1,
+      "risk_category": "rheumatologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.643667+00:00"
+  },
+  "C211": {
+    "payload": {
+      "icd_code": "C211",
+      "matching_prefix": "C2",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.659741+00:00"
+  },
+  "C7889": {
+    "payload": {
+      "icd_code": "C7889",
+      "matching_prefix": "C7",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.663795+00:00"
+  },
+  "C786": {
+    "payload": {
+      "icd_code": "C786",
+      "matching_prefix": "C7",
+      "condition_name": "Cancer",
+      "charlson_weight": 2,
+      "risk_category": "oncologic",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.667352+00:00"
+  },
+  "I69351": {
+    "payload": {
+      "icd_code": "I69351",
+      "matching_prefix": "I6",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.681017+00:00"
+  },
+  "I69391": {
+    "payload": {
+      "icd_code": "I69391",
+      "matching_prefix": "I6",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.684745+00:00"
+  },
+  "I5043": {
+    "payload": {
+      "icd_code": "I5043",
+      "matching_prefix": "I50",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.688594+00:00"
+  },
+  "42830": {
+    "payload": {
+      "icd_code": "42830",
+      "matching_prefix": "428",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.696601+00:00"
+  },
+  "E11628": {
+    "payload": {
+      "icd_code": "E11628",
+      "matching_prefix": "E11",
+      "condition_name": "Diabetes",
+      "charlson_weight": 1,
+      "risk_category": "endocrine",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.701436+00:00"
+  },
+  "J441": {
+    "payload": {
+      "icd_code": "J441",
+      "matching_prefix": "J44",
+      "condition_name": "COPD",
+      "charlson_weight": 1,
+      "risk_category": "respiratory",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.709284+00:00"
+  },
+  "I6522": {
+    "payload": {
+      "icd_code": "I6522",
+      "matching_prefix": "I6",
+      "condition_name": "Cerebrovascular Disease",
+      "charlson_weight": 1,
+      "risk_category": "neurological",
+      "is_high_risk": false
+    },
+    "timestamp": "2026-02-23T15:39:34.720962+00:00"
+  },
+  "42843": {
+    "payload": {
+      "icd_code": "42843",
+      "matching_prefix": "428",
+      "condition_name": "Congestive Heart Failure",
+      "charlson_weight": 1,
+      "risk_category": "cardiovascular",
+      "is_high_risk": true
+    },
+    "timestamp": "2026-02-23T15:39:34.740616+00:00"
+  }
+}

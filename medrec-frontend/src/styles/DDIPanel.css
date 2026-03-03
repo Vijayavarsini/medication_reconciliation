@@ -1,0 +1,692 @@
+/* DDI Panel Styles - PharmacistDDIPanel and DoctorDDIPanel */
+
+.ddi-panel {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  overflow: visible;
+  background: linear-gradient(155deg, rgba(43, 62, 92, 0.78), rgba(27, 41, 63, 0.86));
+  backdrop-filter: blur(8px);
+  margin-bottom: 24px;
+  box-shadow: 0 18px 44px -24px rgba(15, 23, 42, 0.82);
+}
+
+.ddi-panel.loading,
+.ddi-panel.error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+  min-height: 200px;
+}
+
+.ddi-panel.loading {
+  flex-direction: column;
+  gap: 16px;
+  color: #bfd0e8;
+}
+
+.ddi-panel.loading .spinner {
+  width: 32px;
+  height: 32px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ddi-panel.error {
+  flex-direction: column;
+  gap: 16px;
+  color: #fca5a5;
+  background: rgba(127, 29, 29, 0.1);
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+.ddi-panel.error .error-icon {
+  width: 40px;
+  height: 40px;
+  color: #fca5a5;
+}
+
+.ddi-panel.empty {
+  padding: 30px 20px;
+  text-align: center;
+  color: #bfd0e8;
+}
+
+/* Panel Header */
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  gap: 20px;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-title h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: white;
+}
+
+.header-icon {
+  width: 20px;
+  height: 20px;
+  color: #fbbf24;
+}
+
+.header-icon.warning {
+  color: #f97316;
+}
+
+.alert-stats {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.stat-badge {
+  padding: 6px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+.stat-badge.detected {
+  background: rgba(96, 165, 250, 0.1);
+  color: #60a5fa;
+  border-color: rgba(96, 165, 250, 0.25);
+}
+
+.stat-badge.escalated {
+  background: rgba(249, 115, 22, 0.1);
+  color: #fb923c;
+  border-color: rgba(249, 115, 22, 0.25);
+}
+
+.stat-badge.pending {
+  background: rgba(248, 113, 113, 0.1);
+  color: #f87171;
+  border-color: rgba(248, 113, 113, 0.25);
+}
+
+.stat-badge.reviewed {
+  background: rgba(34, 197, 94, 0.1);
+  color: #86efac;
+  border-color: rgba(34, 197, 94, 0.25);
+}
+
+/* DDI Alerts Table */
+.ddi-alerts-table {
+  overflow-x: auto;
+}
+
+.ddi-alerts-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ddi-alerts-table thead {
+  background: rgba(10, 16, 28, 0.38);
+}
+
+.ddi-alerts-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #b9cadf;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.ddi-alerts-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: #edf4ff;
+  font-size: 14px;
+}
+
+.ddi-alerts-table tr.alert-row {
+  transition: background-color 0.2s;
+}
+
+.ddi-alerts-table tr.alert-row:hover {
+  background-color: rgba(116, 155, 203, 0.13);
+}
+
+.drug-pair {
+  font-weight: 500;
+  color: #60a5fa;
+}
+
+.drug-pair strong {
+  color: #93c5fd;
+}
+
+.severity-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+}
+
+.severity-badge.high {
+  background: rgba(220, 38, 38, 0.2);
+  color: #fca5a5;
+  border-color: rgba(220, 38, 38, 0.28);
+}
+
+.severity-badge.medium {
+  background: rgba(245, 158, 11, 0.2);
+  color: #fbd34d;
+  border-color: rgba(245, 158, 11, 0.28);
+}
+
+.severity-badge.low {
+  background: rgba(34, 197, 94, 0.2);
+  color: #86efac;
+  border-color: rgba(34, 197, 94, 0.28);
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+  border: 1px solid transparent;
+}
+
+.status-badge.detected {
+  background: rgba(96, 165, 250, 0.2);
+  color: #93c5fd;
+  border-color: rgba(96, 165, 250, 0.28);
+}
+
+.status-badge.escalated {
+  background: rgba(249, 115, 22, 0.2);
+  color: #fed7aa;
+  border-color: rgba(249, 115, 22, 0.28);
+}
+
+.status-badge.reviewed {
+  background: rgba(34, 197, 94, 0.2);
+  color: #86efac;
+  border-color: rgba(34, 197, 94, 0.28);
+}
+
+.status-badge.overridden {
+  background: rgba(139, 92, 246, 0.2);
+  color: #d8b4fe;
+  border-color: rgba(139, 92, 246, 0.28);
+}
+
+.status-badge.pending {
+  background: rgba(248, 113, 113, 0.2);
+  color: #fca5a5;
+  border-color: rgba(248, 113, 113, 0.28);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.ddi-panel .btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.ddi-panel .btn:focus-visible {
+  outline: 2px solid rgba(96, 165, 250, 0.65);
+  outline-offset: 1px;
+}
+
+.ddi-panel .btn-icon {
+  background: rgba(96, 165, 250, 0.1);
+  color: #60a5fa;
+  border: 1px solid rgba(96, 165, 250, 0.3);
+  padding: 6px 8px;
+}
+
+.ddi-panel .btn-icon:hover {
+  background: rgba(96, 165, 250, 0.2);
+  border-color: rgba(96, 165, 250, 0.5);
+}
+
+.ddi-panel .btn-primary {
+  background: #1d4ed8;
+  color: white;
+  border: 1px solid #2563eb;
+}
+
+.ddi-panel .btn-primary:hover:not(:disabled) {
+  background: #2563eb;
+  border-color: #3b82f6;
+}
+
+.ddi-panel .btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ddi-panel .btn-sm {
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.ddi-panel .btn-secondary {
+  background: rgba(148, 163, 184, 0.16);
+  color: #e2e8f0;
+  border: 1px solid rgba(148, 163, 184, 0.38);
+}
+
+.ddi-panel .btn-secondary:hover:not(:disabled) {
+  background: rgba(148, 163, 184, 0.24);
+  border-color: rgba(148, 163, 184, 0.52);
+}
+
+.ddi-panel .btn-warning {
+  background: rgba(245, 158, 11, 0.1);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.ddi-panel .btn-warning:hover:not(:disabled) {
+  background: rgba(245, 158, 11, 0.2);
+  border-color: rgba(245, 158, 11, 0.5);
+}
+
+/* Alert Details Expansion */
+.alert-details {
+  background: rgba(15, 23, 42, 0.22);
+}
+
+.alert-details td {
+  padding: 16px;
+}
+
+.details-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.detail-item {
+  flex: 1;
+  min-width: 0;
+}
+
+.detail-item strong {
+  display: block;
+  color: #d1d5db;
+  margin-bottom: 6px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #9ca3af;
+}
+
+.detail-item p {
+  margin: 0;
+  color: #eef4ff;
+  font-size: 14px;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+/* DDI Alerts List (Doctor View) */
+.ddi-alerts-list {
+  display: grid;
+  gap: 16px;
+  padding: 20px;
+}
+
+.escalation-notice {
+  padding: 12px 20px;
+  background: rgba(59, 130, 246, 0.16);
+  border-left: 4px solid #3b82f6;
+  color: #bfdbfe;
+  font-size: 13px;
+}
+
+.escalation-notice p {
+  margin: 0;
+}
+
+.ddi-alert-card {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  background: rgba(34, 49, 74, 0.72);
+  overflow: hidden;
+  transition: all 0.22s ease;
+}
+
+.ddi-alert-card:hover {
+  border-color: rgba(147, 197, 253, 0.42);
+  background: rgba(39, 57, 86, 0.82);
+}
+
+.ddi-alert-card.escalated {
+  border-left: 4px solid #f97316;
+}
+
+.card-header {
+  padding: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.drug-info h4 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #60a5fa;
+}
+
+.metadata {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.source-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 4px;
+  color: #d1d5db;
+  font-size: 11px;
+}
+
+.card-body {
+  padding: 16px;
+  display: grid;
+  gap: 12px;
+}
+
+.evidence {
+  background: rgba(15, 23, 42, 0.22);
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.evidence strong {
+  display: block;
+  color: #d1d5db;
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.evidence p {
+  margin: 0;
+  color: #edf4ff;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.pharmacist-note {
+  background: rgba(2, 132, 199, 0.12);
+  border-left: 3px solid #0284c7;
+  padding: 12px;
+  border-radius: 4px;
+}
+
+.pharmacist-note strong {
+  display: block;
+  color: #06b6d4;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+
+.note-content {
+  margin: 0;
+  color: #edf4ff;
+  font-size: 14px;
+  line-height: 1.6;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.pharmacist-note small {
+  color: #b4c5dd;
+  font-size: 12px;
+  font-style: normal;
+}
+
+.card-actions {
+  padding: 12px 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(2, 6, 23, 0.72);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modal-content {
+  background: rgba(30, 45, 68, 0.97);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  max-width: 500px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+}
+
+.btn-close {
+  background: none;
+  border: none;
+  color: #9ca3af;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.btn-close:hover {
+  color: #e5e7eb;
+}
+
+.modal-body {
+  padding: 20px;
+  display: grid;
+  gap: 16px;
+}
+
+.alert-summary {
+  background: rgba(15, 23, 42, 0.28);
+  padding: 12px;
+  border-radius: 6px;
+  display: grid;
+  gap: 8px;
+}
+
+.alert-summary p {
+  margin: 0;
+  font-size: 14px;
+  color: #e5e7eb;
+}
+
+.form-group {
+  display: grid;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 500;
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+.required {
+  color: #f87171;
+}
+
+.form-input,
+.form-textarea {
+  background: #18263d;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #e5e7eb;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+}
+
+textarea.form-input {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-group small {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.modal-footer {
+  display: flex;
+  gap: 12px;
+  padding: 16px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  justify-content: flex-end;
+}
+
+.modal-footer .btn {
+  flex: 1;
+  justify-content: center;
+}
+
+/* Spinner for loading */
+.spinner-small {
+  width: 14px;
+  height: 14px;
+  animation: spin 1s linear infinite;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .panel-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .alert-stats {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .ddi-alerts-table {
+    font-size: 12px;
+  }
+
+  .ddi-alerts-table th,
+  .ddi-alerts-table td {
+    padding: 8px 10px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .ddi-panel .btn-sm {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .details-content {
+    grid-template-columns: 1fr;
+  }
+
+  .ddi-alerts-list {
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .modal-overlay {
+    padding: 10px;
+  }
+
+  .modal-content {
+    max-height: 95vh;
+  }
+}

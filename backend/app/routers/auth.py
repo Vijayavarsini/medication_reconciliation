@@ -1,0 +1,1 @@
+from backend.app.auth.auth_router import router
